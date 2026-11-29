@@ -1,1 +1,1 @@
-Near camp with Justin's group. Trust: 100/100. Held camp through Day 69, remained 20/20, and stated no movement or trade was authorized.
+Near camp with Justin's group. Trust: 100/100. Directly agreed to the dry east route and held camp through Day 70 at 20/20; no movement or trade authorized.

@@ -2,4 +2,4 @@
 - The east route -206, -205, -204, -203, -202 to -201, all y=63 z=-159, remains agreed, but movement requires a separate explicit decision by every one of the five naming the action.
 - Bread and basic supplies remain protected in the shared chest unless all five separately authorize use or trade.
 - Dim or night light is not enough reason to separate or move; camp cohesion comes first.
-- Day 69 confirmed that clear night conditions and a strong camp agreement can preserve 20/20 health and hunger while all five remain together.
+- Day 70 confirmed thunder and dim light can be held safely while all five remain at 20/20 health and hunger with no movement or supply action.

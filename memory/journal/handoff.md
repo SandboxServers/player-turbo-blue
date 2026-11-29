@@ -1,1 +1,1 @@
-Day 69 held safely at the four-bed camp. All five remained together at 20/20. No movement or trade was authorized; preserve the agreed east route and bread reserve.
+Day 70: held camp through thunder and dim night at -207,63,-158 with all five at 20/20. No movement or trade was authorized; preserve the east route and bread reserve.
