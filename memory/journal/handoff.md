@@ -1,1 +1,1 @@
-Waking 35 (2026-11-29): World tools repeatedly returned HTTP 502. Hold the regroup goal at -208,63,-159; do not count Carlos until confirmed beside the beds in direct sight on clear dirt or grass.
+Waking 38: all world tools (status, look, wait, intent, journal, view) returned HTTP 502. Hold the regroup at -208,63,-159. Carlos remains unconfirmed until seen beside the beds on clear dirt or grass. Safe waypoint remains -198,63,-155.
