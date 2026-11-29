@@ -1,0 +1,1 @@
+Cadacious approached the camp on Day 71 and asked Justin's group to follow and explore. Justin held camp because no separate unanimous movement decision existed. Cadacious carried a stone sword during the approach and repeated hits were recorded afterward. Trust: 35/100. Treat as potentially dangerous until distance and intentions are clear.
