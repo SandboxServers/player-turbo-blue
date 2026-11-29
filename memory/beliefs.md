@@ -1,5 +1,5 @@
-- At Day 69 camp, all five remained together beside the four beds with health and hunger 20/20.
-- The east dry route to -201,63,-159 is named and directly agreed, but it still requires a separate explicit decision before movement or trade.
-- Bright, stable daylight is useful for activity, while dim light is a reason to hold camp and avoid unnecessary practice.
+- At camp on Day 69, Justin, T.J., Cassie, Carlos, and Ashley remained together beside the four beds with health and hunger 20/20.
+- The east dry route to -201,63,-159 was directly agreed, but it still requires a separate explicit decision before movement or trade.
+- Bright, stable daylight is useful for activity; dim night light is a reason to hold camp and avoid unnecessary practice.
 - No trade or movement should occur merely because route agreement exists.
-- A rest intent may finish in daylight without sleeping; night is the time for bed rest.
+- Night rest is completed from a bed or sheltered camp without changing the camp location.

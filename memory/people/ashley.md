@@ -1,1 +1,1 @@
-Trust: 90/100. Ashley remained at the camp with Justin and helped maintain the safe four-person hold while Carlos was separated.
+Ashley was present and held camp through Day 69. Trust: 100/100. She supported camp safety and required separate authorization before any movement or trade.

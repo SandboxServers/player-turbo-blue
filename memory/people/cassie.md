@@ -1,1 +1,1 @@
-Trust: 90/100. Cassie is careful at the camp and actively directed Carlos toward clear ground while preserving the direct-sight count.
+Cassie was present and held camp through Day 69. Trust: 100/100. She supported the direct route agreement and the rule requiring separate action authorization.

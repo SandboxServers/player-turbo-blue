@@ -1,1 +1,1 @@
-Waking 311 held Day 68 at camp and slept into Day 69 safely. All five remained together beside the four beds; health/hunger 20/20. The east dry route was agreed but no separate movement or trade decision was authorized.
+Day 69 ended safely at the four-bed camp. All five remained together; health and hunger 20/20. The east route is agreed but no separate movement or trade decision was authorized. Bread and supplies remain untouched.

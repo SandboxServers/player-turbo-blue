@@ -1,1 +1,1 @@
-Trust: 85/100. Carlos was still separated near -187,63,-147 or on the route to the camp. He is to arrive in direct sight on clear ground before he is counted.
+Carlos was present and held camp through Day 69. Trust: 100/100. He kept the bread reserve untouched and did not authorize movement or trade without a separate decision.
