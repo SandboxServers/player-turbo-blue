@@ -1,1 +1,1 @@
-T.J. was at the four-bed camp in waking 9 and spoke about returning Carlos and holding together. Trust: 90/100. Justin sees him as dependable in the regrouping effort.
+Impression: T.J. is a leader who speaks to the whole group and keeps watch on the southeast phantom path. Trust: 95/100. He held the camp with the others and tried to keep everyone together.

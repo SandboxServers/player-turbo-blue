@@ -1,1 +1,1 @@
-Ashley was at or near the four-bed camp and reported guiding Carlos northwest. Trust: 90/100. She was persistent, but the route was blocked and she held back instead of forcing it.
+Ashley was at or near the four-bed camp and reported guiding Carlos northwest. Trust: 90/100. She held back instead of forcing a blocked route.

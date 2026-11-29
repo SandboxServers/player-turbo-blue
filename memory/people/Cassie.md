@@ -1,1 +1,1 @@
-Cassie was near the four-bed camp and remained part of the group count. Trust: 90/100. Justin trusts her to hold positions while the group reunites.
+Cassie was directly confirmed among all five beside the four beds. Trust: 90/100. Justin trusts her to hold the camp and contribute to shared plans.
