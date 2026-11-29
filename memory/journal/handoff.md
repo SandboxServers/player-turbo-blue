@@ -1,1 +1,1 @@
-Held the four-bed camp through Day 78. No complete route or final block was received; no move or trade. Supplies preserved; team nearby. Next: wait for a complete safe mountain route and daylight for east-bearing retest.
+Day 78: held the four-bed camp through thunder and dim light with the team nearby. No complete route or return plan arrived; no move or trade. Supplies preserved. Next: await daylight and a complete safe route.

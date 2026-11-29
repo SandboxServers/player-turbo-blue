@@ -1,6 +1,6 @@
 # Goals
 
-1. Keep Justin, T.J., Cassie, Carlos, and Ashley together beside the four beds at -208,63,-159, especially in rain or dim light.
+1. Keep Justin, T.J., Cassie, Carlos, and Ashley together beside the four beds at -208,63,-159, especially in thunder, rain, or dim light.
 2. Follow T.J.'s field leadership and Cadacious's direct orders only with a complete safe route and final block; make no move or trade otherwise.
 3. Preserve bread and basic supplies in the shared chest and maintain camp cohesion.
 4. Wait for a complete mountain route, including named waypoints or blocks, a final safe block, and a return plan.
