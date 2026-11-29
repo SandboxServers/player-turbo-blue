@@ -1,3 +1,5 @@
 - Breaking the support at y62 cleared the glass trap at -192,63,-149, though Justin fell and lost 2 health.
 - The four-bed camp is around -208,63,-159, with beds, a furnace, and crafting tables nearby.
-- A phantom was hostile farther east; Justin is safest grouped with friends.
+- Justin confirmed Carlos by sight near -187,63,-147 at dawn on day 37 and began returning with him to camp.
+- Ashley may still need direct confirmation; T.J. and Cassie were close at the camp area.
+- A phantom was hostile near camp at night, but no phantoms remained in the camp look at dawn.
