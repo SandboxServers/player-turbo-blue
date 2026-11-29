@@ -1,1 +1,1 @@
-Trust: 100/100. Carlos held at camp at 20/20 and asked for a named separate decision with direct approval from all five before movement or trade.
+Trust: 100/100. Held camp at 20/20 and required a named separate decision with direct approval from all five before movement or trade.

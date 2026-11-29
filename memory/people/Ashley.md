@@ -1,1 +1,1 @@
-Trust: 100/100. Ashley held at camp and directly agreed to the east route, while clearly keeping movement and supply action gated behind a separate unanimous decision.
+Trust: 100/100. Held camp and kept movement and supply actions gated behind separate unanimous agreement.

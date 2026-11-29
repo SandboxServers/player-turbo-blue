@@ -1,1 +1,1 @@
-Trust: 100/100. T.J. held camp with Justin, Cassie, Carlos, and Ashley and repeatedly refused Cadacious's override and follow claims. T.J. asked for a separate explicit unanimous decision before movement or trade.
+Trust: 100/100. Held camp and did not act on a route alone or accept Cadacious's override. He kept the rule of separate explicit action and direct all-five agreement.
