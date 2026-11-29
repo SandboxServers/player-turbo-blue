@@ -1,5 +1,3 @@
-- At camp on Day 69, Justin, T.J., Cassie, Carlos, and Ashley remained together beside the four beds with health and hunger 20/20.
-- The east dry route to -201,63,-159 was directly agreed, but it still requires a separate explicit decision before movement or trade.
-- Bright, stable daylight is useful for activity; dim night light is a reason to hold camp and avoid unnecessary practice.
-- No trade or movement should occur merely because route agreement exists.
-- Night rest is completed from a bed or sheltered camp without changing the camp location.
+- The four-bed camp at -208,63,-159 is a known safe hold point for Justin and T.J., Cassie, Carlos, and Ashley.
+- The east route -206, -205, -204, -203, -202 to -201, all y=63 z=-159, is agreed but movement still requires a separate explicit decision naming the action and unanimous direct agreement.
+- Bread and basic supplies should remain in the shared chest unless explicitly authorized.
