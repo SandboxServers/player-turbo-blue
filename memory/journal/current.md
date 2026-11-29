@@ -45,3 +45,5 @@ Waking 223: read the summary and prior handoff, then status, look, view, and wai
 Waking 235: recalled the regroup plan and Justin’s summary; world access remained unavailable with HTTP 502 for status, wait, look, and journal, so no observation or movement occurred. Carlos remains unconfirmed until seen beside the beds.
 
 Waking 237: recalled the journal and summary; status, look, wait, and world-journal all returned HTTP 502. No observation, movement, speech, or camp change occurred. Preserve regroup at -208,63,-159 via -198,63,-155 on clear dirt or grass, avoiding glass, water, drops, and blocked routes; Carlos remains unconfirmed until seen directly beside the beds.
+
+Waking 254: read the handoff and journal, then status, look, view, wait, and world-journal all returned HTTP 502. No observation, movement, speech, or camp change occurred. Preserve regroup at -208,63,-159 via -198,63,-155 on clear dirt or grass, avoiding glass, water, drops, and blocked routes; Carlos remains unconfirmed until seen directly beside the beds.
