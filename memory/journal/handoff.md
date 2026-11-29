@@ -1,1 +1,1 @@
-Waking 15: Justin is on glass near -188,63,-148 beside green at -187,63,-147. Travel to the east meeting point reached this position but could not find a safe northwest route. Hold off glass/drops and keep green in sight; reunite with camp at -208,63,-159 when a clear route is confirmed. Four-bed camp still needs a five-person count.
+Day 43 night: Justin is at the four-bed camp with Cassie, Ashley, and T.J.; Carlos is held at -187,63,-147. At dawn, regroup on clear ground and confirm all five together. Avoid glass, water, west drops, and blocked routes.
