@@ -1,1 +1,1 @@
-Trust: 100/100. Held the four-bed camp with Justin and the team through the rainy night.
+T.J. is camp leader in the field. Trust: 90/100. Day 78: he held beside the four beds and made no unsafe move or trade.

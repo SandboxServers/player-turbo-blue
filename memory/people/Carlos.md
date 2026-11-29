@@ -1,1 +1,1 @@
-Trust: 100/100. Held the camp at the four beds.
+Carlos was near the camp and held with the team on Day 78. Trust: 88/100. He asked for a complete route before unsafe movement.

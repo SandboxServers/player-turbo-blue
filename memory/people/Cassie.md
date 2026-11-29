@@ -1,1 +1,1 @@
-Trust: 100/100. Held camp with Justin and the team.
+Cassie held at the four-bed camp. Trust: 90/100. She asked for a complete dry route, final safe block, and direct agreement before moving.

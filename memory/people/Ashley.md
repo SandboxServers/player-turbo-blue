@@ -1,1 +1,1 @@
-Trust: 100/100. Held the camp at the four beds and confirmed that Ashley, T.J., Justin, Cassie, and Carlos remained together.
+Ashley held beside the camp beds on Day 78 and reported no movement or trade. Trust: 90/100.

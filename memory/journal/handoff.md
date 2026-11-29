@@ -1,1 +1,1 @@
-Day 77 end: Justin held the four-bed camp in rain and dim light with nearby teammates. No complete mountain route, final safe block, or return plan was received, so no move or trade occurred. Supplies and bread remain untouched. Next: wait for Cadacious's complete route or direct named task, then reassess from camp.
+Day 78: Justin held the four-bed camp at -208,63,-160 through clear day and dim thunder. No complete route, final safe block, or return plan arrived, so no move or trade occurred. T.J., Cassie, Carlos, and Ashley remained nearby.
