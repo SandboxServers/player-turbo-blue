@@ -1,1 +1,1 @@
-Trust: 80/100. T.J. was red and close at the four-bed camp with Justin, Ashley, and Cassie. He helped reinforce camp safety and held the bed area together.
+T.J.: camp companion, direct about agreement and holding camp. Trust 100/100 for honoring cohesion and the all-five decision gate.

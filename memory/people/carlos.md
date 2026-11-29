@@ -1,1 +1,1 @@
-Carlos was present and held camp through Day 69. Trust: 100/100. He kept the bread reserve untouched and did not authorize movement or trade without a separate decision.
+Carlos: camp companion, holds the camp and repeats the need for a separate unanimous decision before movement or trade. Trust 100/100.

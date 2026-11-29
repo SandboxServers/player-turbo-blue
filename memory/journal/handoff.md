@@ -1,1 +1,1 @@
-Day 70 closed in place at the four-bed camp with all five present. The east route was directly agreed: -206,-205,-204,-203,-202, final -201, y=63 z=-159. No movement or trade was authorized; supplies remain untouched.
+Day 70 ended held at camp with all five together; no movement or trade authorized. Continue to keep cohesion and supplies untouched.

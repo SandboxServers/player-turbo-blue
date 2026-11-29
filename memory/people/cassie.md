@@ -1,1 +1,1 @@
-Cassie was present and held camp through Day 69. Trust: 100/100. She supported the direct route agreement and the rule requiring separate action authorization.
+Cassie: camp companion, consistently confirms camp holds and no unauthorized movement or trade. Trust 100/100.

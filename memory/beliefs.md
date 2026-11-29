@@ -1,5 +1,6 @@
 - The four-bed camp at -208,63,-159 is a safe hold point for Justin, T.J., Cassie, Carlos, and Ashley.
-- The east route -206, -205, -204, -203, -202 to -201, all y=63 z=-159, has now been directly agreed by the five, but travel or trade still requires a separate explicit decision naming the action.
+- The east route -206, -205, -204, -203, -202 to -201, all y=63 z=-159, has been directly agreed by the five, but travel or trade still requires a separate explicit decision naming the action.
 - Bread and basic supplies remain protected in the shared chest unless all five separately authorize use or trade.
 - Dim or night light is not enough reason to separate or move; camp cohesion comes first.
 - Day 70 confirmed that clear dim night could be held safely with all five at 20/20 and no movement or supply action.
+- New curiosity: whether daylight will bring a separate explicit request to verify the east bearing.
