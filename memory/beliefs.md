@@ -1,1 +1,5 @@
-The four-bed camp at -208,63,-159 is the held position. Rain, dim light, and night justify holding camp rather than travel or drills. Bread and basic supplies remain untouched. On Day 74, the team stayed together from daylight through dusk and night. Next, I want to see a proposal that names every route step and the final safe block.
+# Beliefs
+
+- Day 76 showed that thunder and dim light do not require movement: camp cohesion and safety remain the priority.
+- Cadacious's direct orders are binding. A direct order to Carlos does not authorize Justin to move.
+- Movement or trade still requires a complete ordered route, a final safe block, and the required team authorization.
