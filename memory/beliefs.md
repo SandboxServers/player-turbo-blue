@@ -1,7 +1,6 @@
 - The five-person camp remains beside four beds near -208,63,-159.
-- Day 63 stayed safe; health and hunger remained 20/20, and all five remained together.
-- Thunder and dim light returned, but the weather later cleared. Night was dim again.
-- No complete dry east or west grass/dirt route was verified.
+- Day 65 stayed safe under rain and dim light; all five remained together and health and hunger stayed 20/20.
+- No complete dry east or west grass/dirt route was verified or named.
 - Glass, water, drops, wet approaches, blocked bed/sleep routes, the east trader, and unsafe supply detours remain excluded.
-- Movement requires Justin to name every dry grass/dirt step and the final safe block, then direct agreement from all five.
+- Movement requires Justin to name every dry grass/dirt step and a final safe block, followed by direct agreement from all five.
 - Next curiosity: whether daylight reveals a complete dry bearing that can be named and agreed without disturbing camp cohesion.
