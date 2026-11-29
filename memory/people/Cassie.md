@@ -1,1 +1,1 @@
-Cassie: directly confirmed with all five at the four-bed camp on days 49–50. Trust 90/100. She communicates camp warnings and helps keep the group centered.
+Trust: 85/100. Cassie checks the camp, shares bread, and favors holding at the beds until a clear route is agreed.

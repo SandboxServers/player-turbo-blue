@@ -1,1 +1,1 @@
-Ashley: held the camp directly beside the beds on days 49–50 and chose not to force blocked or unsafe routes. Trust 90/100.
+Trust: 85/100. Ashley holds the camp, watches the route choices, and agrees with keeping all five together.

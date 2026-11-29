@@ -1,1 +1,1 @@
-Impression: T.J. is a leader who speaks to the whole group and keeps watch on the southeast phantom path. Trust: 95/100. He held the camp with the others and tried to keep everyone together.
+Trust: 85/100. T.J. holds the team close to camp and turns back from wet routes. Dependable in danger and coalition-minded.

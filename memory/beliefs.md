@@ -1,1 +1,7 @@
-The camp is held directly at -208,63,-159 with T.J., Cassie, Carlos, Ashley, Justin, and four beds. Clear grass and dirt can be found near camp, while southwest ground includes water and the camp area is partly enclosed by glass. Wet approaches and glass routes are unsafe for the goal of keeping supplies searched and the group together. Dawn rain may reduce visibility, so a route should be surveyed before a shared search.
+- Day 51: the west of camp contains wet ground and the known wheat patch could not be reached safely from clear ground.
+- North of camp ends at deep water near -208,63,-165; it is not a dry route.
+- Southeast and unknown routes have not been confirmed safe and should remain avoided.
+- Clear grass and dirt routes are the only routes worth attempting while keeping the group together.
+- Four beds and the shared chest give the five-person camp a stable holding point.
+- Bread has been kept in shared reserves, and the group can remain fed.
+- The camp has no need for a risky daytime move until a clearly dry route is found.

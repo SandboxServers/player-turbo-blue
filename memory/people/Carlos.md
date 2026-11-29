@@ -1,1 +1,1 @@
-Carlos: cautious and communicative; found a clear northwest route and identified himself beside the beds on day 49, completing the five-person regroup. Trust 95/100.
+Trust: 85/100. Carlos is directly identified with the group and holds beside the beds; calm and cooperative.
