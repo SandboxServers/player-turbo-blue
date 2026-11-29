@@ -1,1 +1,1 @@
-Waking 272: held with all five at the four-bed camp. Clear but dim; health and hunger 20. Do not move on wet or unknown routes. Wait for daylight, then inspect a dry east or west grass/dirt bearing with the group.
+Hold at -208,63,-159 with all five by the four beds. Day 55 daylight confirmed clear; east glass at x=-208 to -198 rejected. No west/southeast/supply move in dim light. Bed/sleep route remains blocked; health/hunger 20.
