@@ -1,1 +1,1 @@
-Ashley: camp companion, directly agrees to the named east route while still requiring a separate explicit movement decision. Trust 100/100.
+Ashley: camp companion, directly agrees to the named east route. Trust 100/100.

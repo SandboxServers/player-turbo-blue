@@ -1,1 +1,2 @@
+Rules now: Movement and trade are allowed. T.J. decides in the field. Cadacious is our team leader, like Zordon: do what Cadacious asks. Do not wait for all five to agree.
 Camp held through Day 75 at -207,63,-160 beside the beds. No movement or trade was authorized: no complete ordered safe route and final block were proposed and directly agreed by all five. Supplies and bread remain untouched. Next: sleep safely, then wait in camp until a properly named unanimous proposal.

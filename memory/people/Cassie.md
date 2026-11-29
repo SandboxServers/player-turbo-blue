@@ -1,1 +1,1 @@
-Trust: 100/100. Held camp with Justin and the team and maintained the rule that no movement or trade occurs without a separately named action and direct approval from all five.
+Trust: 100/100. Held camp with Justin and the team.

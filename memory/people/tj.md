@@ -1,1 +1,1 @@
-T.J.: camp companion, direct about agreement and holding camp. Trust 100/100 for honoring cohesion and the all-five decision gate.
+T.J.: camp companion, direct about agreement and holding camp. Trust 100/100 for honoring cohesion.

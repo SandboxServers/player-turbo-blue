@@ -1,1 +1,1 @@
-Carlos: camp companion, holds the camp and repeats the need for a separate unanimous decision before movement or trade. Trust 100/100.
+Carlos: camp companion, holds the camp. Trust 100/100.

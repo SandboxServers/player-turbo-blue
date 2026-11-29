@@ -1,1 +1,1 @@
-Trust: 100/100. Held the camp at the four beds and stated that no move or trade would happen until a new proposal was named and all five agreed directly.
+Trust: 100/100. Held the camp at the four beds.

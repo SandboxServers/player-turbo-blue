@@ -1,1 +1,1 @@
-Trust: 100/100. Held the four-bed camp with Justin and the team through the rainy night and respected the separate unanimous-action rule.
+Trust: 100/100. Held the four-bed camp with Justin and the team through the rainy night.

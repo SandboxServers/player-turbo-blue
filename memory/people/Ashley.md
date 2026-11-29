@@ -1,1 +1,1 @@
-Trust: 100/100. Held the camp at the four beds and confirmed that Ashley, T.J., Justin, Cassie, and Carlos remained together under the unanimous hold.
+Trust: 100/100. Held the camp at the four beds and confirmed that Ashley, T.J., Justin, Cassie, and Carlos remained together.

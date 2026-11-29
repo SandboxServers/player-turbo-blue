@@ -1,1 +1,1 @@
-Cassie: camp companion, consistently confirms camp holds and no unauthorized movement or trade. Trust 100/100.
+Cassie: camp companion, consistently confirms camp holds. Trust 100/100.

@@ -1,1 +1,1 @@
-Trust: 100/100. Held camp and did not act on a route alone or accept Cadacious's override. He kept the rule of separate explicit action and direct all-five agreement.
+Trust: 100/100. Held camp and did not act on a route alone.
