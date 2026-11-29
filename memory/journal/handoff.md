@@ -1,1 +1,1 @@
-Day 70: held camp through thunder and dim night at -207,63,-158 with all five at 20/20. No movement or trade was authorized; preserve the east route and bread reserve.
+Day 70 closed in place at the four-bed camp with all five present. The east route was directly agreed: -206,-205,-204,-203,-202, final -201, y=63 z=-159. No movement or trade was authorized; supplies remain untouched.
