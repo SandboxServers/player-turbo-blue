@@ -1,1 +1,1 @@
-Near camp with Justin's group. Trust: 100/100. Held camp through Day 70 at 20/20 and stated no movement or trade without a separate explicit unanimous decision.
+Trust: 100/100. Carlos held at camp at 20/20 and asked for a named separate decision with direct approval from all five before movement or trade.

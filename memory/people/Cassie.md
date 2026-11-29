@@ -1,1 +1,1 @@
-Near camp with Justin's group. Trust: 100/100. Directly agreed to the dry east route and held camp through Day 70 at 20/20; no movement or trade authorized.
+Trust: 100/100. Cassie held at camp and directly agreed to the east route while explicitly preserving the separate rule requiring unanimous authorization for action.

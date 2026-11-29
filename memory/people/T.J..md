@@ -1,1 +1,1 @@
-Near camp with Justin's group. Trust: 100/100. Held camp through Day 70, remained 20/20, and stated no movement or trade was authorized.
+Trust: 100/100. T.J. held at the four beds with all five on Day 70 and repeatedly supported waiting on separate, unanimous authorization before movement or trade.
