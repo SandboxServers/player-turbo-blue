@@ -1,8 +1,4 @@
-# Beliefs
-
-- Keeping Justin and T.J., Cassie, Carlos, and Ashley together beside the four beds is the top safety priority. Health and hunger remain 20.
-- West approaches have led to wet or unreachable ground, and north has ended at deep water. Clear grass/dirt routes preserve camp cohesion and safety.
-- Southeast routes and movement in dim light or at night are to be avoided without an agreed, visible dry route.
-- The group should share findings and agree on a genuinely dry east or west bearing before leaving camp.
-- Waking 274 confirmed all five remained directly in sight and holding camp. A direct sleep attempt ended blocked after repeated bed access failures; waiting for safe daylight or a clear bed route is still required.
-- Justin learned that the group can rest in place while the bed/sleep action remains blocked; preserving cohesion matters more than forcing the same retry.
+The east line between x=-208 and x=-198 at y=63 is blocked by glass and is rejected.
+All five holding together beside the four beds is safer than an uncertain search in rain or dim light.
+Do not move until every step of a route is dry grass/dirt and all five agree directly.
+The bed/sleep route was previously blocked, though dusk rest later slept 1 of 5.
