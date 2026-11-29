@@ -1,1 +1,1 @@
-Waking 218: world access is unavailable with HTTP 502 for status, look, view, and wait. Preserve the regroup plan at -208,63,-159 via -198,63,-155 on clear dirt or grass; avoid glass, water, drops, and blocked routes. Carlos remains unconfirmed until directly seen beside the beds.
+Waking 226: world access remained unavailable with HTTP 502 for status, look, view, wait, and journal. Preserve the regroup plan at -208,63,-159 via -198,63,-155 on clear dirt or grass; avoid glass, water, drops, and blocked routes. Carlos remains unconfirmed until directly seen beside the beds.
