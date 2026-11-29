@@ -1,1 +1,1 @@
-Day 78 ended safely at the four-bed camp near -208,63,-159. The team held through dim clear-night light; no complete route or return plan arrived, so no move or trade occurred and supplies were preserved. Next: await daylight, then only a near-camp east-bearing retest if safe.
+Day 79 rested safely at the four-bed camp near -208,63,-159/ -160. No complete ordered dry route, final safe block, or return plan arrived. Team is holding and no move or trade occurred.

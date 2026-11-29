@@ -1,5 +1,5 @@
 Justin Stewart is twelve, a martial artist, and the youngest of T.J., Cassie, Carlos, and Ashley. He holds the camp beside the four beds near -208,63,-159 and acts cautiously around routes and trading.
 
-On Day 78, the team remained together through a clear night and dim light. No complete route, final safe block, or return plan arrived. Justin made no move or trade, preserved supplies, and confirmed the camp-holding stance. Turbored separately confirmed the same no-move decision.
+On Day 79, dawn remained clear and bright. Justin stayed near the camp, made a brief east-side daylight survey, and heard teammates affirm the no-movement/no-trade stance while no complete route or return plan existed. He preserved supplies and kept to the camp.
 
-Next: await daylight, then retest the east bearing only if it is safe and close to camp. Move or trade only when T.J. or Cadacious provides a complete route and safe return plan.
+Next: await a complete safe route and return plan, or continue only a close, safe daylight east-bearing retest near camp.
