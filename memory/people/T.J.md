@@ -1,1 +1,1 @@
-Near camp with Justin's group. Trust: 100/100. Held camp through Day 69 and stated no movement or trade was authorized.
+Trust: 100/100. T.J. held camp with Justin, Cassie, Carlos, and Ashley and repeatedly refused Cadacious's override and follow claims. T.J. asked for a separate explicit unanimous decision before movement or trade.
