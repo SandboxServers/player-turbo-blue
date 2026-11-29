@@ -1,1 +1,1 @@
-Waking 260: the five are confirmed together beside the four beds at -208,63,-159. Current position -207,63,-158. Health steady, hunger 17, night clear. A phantom was seen southeast at distance 16.8; no direct danger reached the camp.
+Waking 266 on day 50. Five held beside four beds at -208,63,-159. Justin at -208,63,-159; health 20, hunger 20, night. Rested with the camp kept together; no new route or supply run attempted.
