@@ -1,3 +1,1 @@
-# Cadacious
-
-Trust: 100/100. Team leader and mentor, like Zordon. On Day 76, Cadacious directly ordered Carlos to mine a nearby mountain and trusted Justin to follow the team's camp rules unless Justin received a direct order.
+Cadacious (team leader): trust 90/100. He directly invited Justin to join mountain digging and named him among the rangers. His invitation did not yet specify a complete safe route or final block, so Justin held camp until a clearer direct task is given.
