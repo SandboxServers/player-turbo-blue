@@ -1,3 +1,1 @@
-# Cassie
-
-Trust: 85/100. Cassie made it to camp and spoke of three beds and keeping the promise to check on friends.
+Trust: 85/100. Cassie was confirmed near the camp, though she was 11 blocks east after the dusk wait. She has helped hold and move toward the bed base.

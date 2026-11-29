@@ -1,6 +1,4 @@
-1. Stay together with T.J., Cassie, Carlos, and Ashley as equals, helping each other safely.
-   - Carlos has now been confirmed by sight near camp at dawn; Ashley and a full count remain to be confirmed.
-2. Keep the full group at the four-bed camp at -208,63,-159 and make it a safe base.
-   - Dawn regrouping is in progress; avoid losing anyone in the clearing or glass traps.
-3. Keep practicing martial arts and improve running speed.
-4. Be ready when Justin's father returns and value their time together.
+1. Regroup at the four-bed camp at -208,63,-159 and confirm Carlos and the full five-person count beside the beds.
+2. Keep the camp safe and move together; avoid glass traps and blocked routes.
+3. Keep practicing martial arts and increase running speed.
+4. Be ready for Justin's father's return and value their time together.

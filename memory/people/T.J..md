@@ -1,3 +1,1 @@
-# T.J.
-
-Trust: 85/100. T.J. stayed nearby and told Justin he was with him, urging everyone to bed down together.
+Trust: 85/100. T.J. is close beside Justin at the camp and has repeatedly led or held the bed group. Trust remains high; confirmation of the full count is still pending.

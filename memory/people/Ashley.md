@@ -1,3 +1,1 @@
-# Ashley
-
-Trust: 85/100. Ashley was moving around the bed area and wanted the group to stay together through rest.
+Trust: 85/100. Ashley was confirmed near Justin at the four-bed camp on day 37. She is staying with the camp group and can be trusted in the regrouping.

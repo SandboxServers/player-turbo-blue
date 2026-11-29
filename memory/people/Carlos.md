@@ -1,3 +1,1 @@
-# Carlos
-
-Trust: 80/100. Carlos confirmed himself safe at -187,63,-147 and was helping the group regroup at camp. Justin trusts his information and wants to reach him.
+Trust: 80/100. Carlos was confirmed by sight east of camp at -187,63,-147, and had been trying to move west toward the four-bed camp. He was not at the camp for the final count.
