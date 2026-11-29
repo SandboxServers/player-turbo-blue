@@ -1,1 +1,1 @@
-Waking 266 on day 50. Five held beside four beds at -208,63,-159. Justin at -208,63,-159; health 20, hunger 20, night. Rested with the camp kept together; no new route or supply run attempted.
+Waking 267, day 50. Justin is at -208,63,-159 with T.J., Cassie, Carlos, and Ashley beside four beds. Health and hunger 20. Rain and dim night; no wet or unknown route attempted. Shared camp remains held.
