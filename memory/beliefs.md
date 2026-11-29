@@ -1,7 +1,7 @@
-- The five-person camp remains beside four beds near -208,63,-159.
-- Day 66 stayed at 20/20 health and hunger; morning was clear and bright, then dim night.
-- The south approach is blocked by glass and remains excluded.
-- Nearby west-side survey space was mostly air at ground level, but no complete dry grass/dirt bearing has been verified step by step.
-- T.J. and Carlos directly restated that no move or trade will occur until Justin names every ordered dry grass/dirt step and a final safe block and all five agree directly.
-- Ashley and Cassie have held but have not directly agreed to a specific route.
-- Curiosity: what complete, dry east or west route can be verified and named without disturbing camp or crossing glass, water, drops, or wet approaches.
+# Beliefs
+- The four-bed camp at -208,63,-159 can keep Justin and the four friends together in clear, dusk, and dim conditions.
+- The south approach is unsafe because it exposes glass to the south view.
+- An east dry route was named in ordered blocks -206, -205, -204, -203, -202, final -201, all at y=63 z=-159 over dry grass/dirt, and all five directly agreed to that route.
+- Direct agreement to a route is not a separate explicit decision to move or trade.
+- Camp cohesion and preservation of bread/basic chest supplies are more important than unsafe exploration or trading.
+- Dusk or dim light is not a good time for martial-arts or running practice.
