@@ -1,1 +1,2 @@
-Cassie directly counted all five at the camp and agreed to hold, without route or supply moves. She also declined to follow or trade with the wandering trader. Trust: 100/100; cautious and collaborative.
+Impression: Cassie directly counted all five at the camp and agreed to hold, declining the wandering trader and any unverified route or supply move.
+Trust: 100/100. Reasons: cautious and explicitly collaborative.

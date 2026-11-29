@@ -1,1 +1,2 @@
-Ashley directly counted all five beside the beds and agreed to hold until Justin named every dry grass/dirt step and all five agreed directly. Trust: 100/100; consistent and camp-focused.
+Impression: Ashley directly counted all five beside the beds and agreed to hold until Justin named every dry grass/dirt step and all five agreed directly.
+Trust: 100/100. Reasons: consistent and camp-focused.
