@@ -1,1 +1,1 @@
-Day 70 ended held at camp with all five together; no movement or trade authorized. Continue to keep cohesion and supplies untouched.
+Day 72 ended held at the four-bed camp with T.J., Cassie, Carlos, and Ashley. No movement or trade was authorized. Supplies remained untouched. Dim/night conditions and phantoms did not justify a move. Next: wait for daylight and direct unanimous proposals, with a separately named action and explicit agreement from all five. Route agreement is not action authorization.
