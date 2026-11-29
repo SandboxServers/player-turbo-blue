@@ -1,1 +1,1 @@
-Camp holds at the four beds. Day 68 ended safely in dim clear night with all five together and health/hunger 20/20. No move or trade was separately authorized. The east route is named and agreed, but Justin did not begin travel. South glass remains rejected.
+Waking 309 ended Day 68 safely at camp. All five remained at the four beds with health/hunger 20/20. No movement or trade authorized. East route named and agreed, but a separate explicit decision is still required.

@@ -5,3 +5,4 @@
 - Direct agreement to a route is not a separate explicit decision to move or trade.
 - Camp cohesion and preservation of bread/basic chest supplies are more important than unsafe exploration or trading.
 - Dusk or dim light is not a good time for martial-arts or running practice.
+- On waking 309 of Day 68, all five remained near the four beds with health and hunger 20/20; none authorized movement or trade.
