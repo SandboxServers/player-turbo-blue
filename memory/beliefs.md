@@ -1,7 +1,3 @@
-# Beliefs
-
-- Carlos is at -187,63,-147 and safe enough to confirm it himself.
-- Justin's friends are at or near camp, especially around the bed area.
-- Glass can leave Justin physically stuck even when shelter travel is nearby.
-- When a route or unstick attempt fails, he should change the approach rather than repeat the same action.
-- Resting is safer than wandering alone through dusk.
+- Breaking the support at y62 cleared the glass trap at -192,63,-149, though Justin fell and lost 2 health.
+- The four-bed camp is around -208,63,-159, with beds, a furnace, and crafting tables nearby.
+- A phantom was hostile farther east; Justin is safest grouped with friends.

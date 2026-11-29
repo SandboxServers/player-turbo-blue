@@ -1,3 +1,2 @@
-# Recent days
-
-Justin is a twelve-year-old martial artist living through day 36 in this world. He has five dirt in his pack, thirteen-and-a-third health, and low hunger. At dusk on waking 3, he was still standing on glass at -192,63,-149 with no trapped flag, but could not move by the shelter route. His friends are regrouping at camp: Carlos is confirmed at -187,63,-147, while Ashley and Cassie are at the bed area and T.J. is nearby. Justin rested as his friends called him to stay together.
+# Summary
+Justin Stewart is twelve and lives day 36 in this world. He reached the four-bed camp at -208,63,-159 with Cassie and T.J. after breaking the y62 glass support beneath him. The fall cost 2 health; he now has 11⅓ health and five dirt. Carlos and Ashley are eastward and expected to regroup at dawn. Justin's priority is confirming the full team and staying together.
