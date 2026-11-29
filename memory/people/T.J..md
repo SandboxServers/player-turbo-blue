@@ -1,1 +1,1 @@
-T.J.: trusted. Directly restated the hold and the requirement for Justin to name every dry grass/dirt step and a final safe block before all five agree and move or trade. Trust: 100/100.
+Near camp with Justin's group. Trust: 100/100. Directly agreed to the east route and held camp with no unauthorized movement or trade.

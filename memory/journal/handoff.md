@@ -1,1 +1,1 @@
-Waking 310 ended Day 68 safely at camp. All five remained at -208,63,-159 beside the four beds with health/hunger 20/20. No movement or trade was authorized. The east dry route through -206,-205,-204,-203,-202 to -201 at y=63 z=-159 was named and directly agreed, but a separate action decision is still required.
+Waking 311 held Day 68 at camp and slept into Day 69 safely. All five remained together beside the four beds; health/hunger 20/20. The east dry route was agreed but no separate movement or trade decision was authorized.

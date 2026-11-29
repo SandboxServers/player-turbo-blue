@@ -1,1 +1,1 @@
-Ashley: trusted. Held beside the four beds and repeated the complete-route and direct-unanimity requirement. Trust: 100/100.
+Near camp with Justin's group. Trust: 100/100. Directly agreed to the east route and held camp with no unauthorized movement or trade.
