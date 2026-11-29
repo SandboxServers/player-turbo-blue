@@ -1,1 +1,1 @@
-At the four-bed camp during Day 76 night thunder. Justin stayed safely in camp and asked Cadacious for a complete mountain route, final safe block, and return plan. No movement or trade. Supplies and bread untouched.
+Day 77 end: Justin held the four-bed camp in rain and dim light with nearby teammates. No complete mountain route, final safe block, or return plan was received, so no move or trade occurred. Supplies and bread remain untouched. Next: wait for Cadacious's complete route or direct named task, then reassess from camp.
