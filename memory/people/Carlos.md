@@ -1,1 +1,1 @@
-Carlos holds at the four-bed camp with T.J., Justin, Cassie, and Ashley. Trust: 100/100. He keeps the complete dry-route and unanimous-direct-agreement rule.
+Carlos: trusted. Directly backed the hold and the requirement for every named dry step, a final safe block, and all five's agreement. Trust: 100/100.

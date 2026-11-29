@@ -1,6 +1,7 @@
 - The five-person camp remains beside four beds near -208,63,-159.
-- Day 65 stayed safe under rain and dim light; all five remained together and health and hunger stayed 20/20.
-- No complete dry east or west grass/dirt route was verified or named.
-- Glass, water, drops, wet approaches, blocked bed/sleep routes, the east trader, and unsafe supply detours remain excluded.
-- Movement requires Justin to name every dry grass/dirt step and a final safe block, followed by direct agreement from all five.
-- Next curiosity: whether daylight reveals a complete dry bearing that can be named and agreed without disturbing camp cohesion.
+- Day 66 stayed at 20/20 health and hunger; morning was clear and bright, then dim night.
+- The south approach is blocked by glass and remains excluded.
+- Nearby west-side survey space was mostly air at ground level, but no complete dry grass/dirt bearing has been verified step by step.
+- T.J. and Carlos directly restated that no move or trade will occur until Justin names every ordered dry grass/dirt step and a final safe block and all five agree directly.
+- Ashley and Cassie have held but have not directly agreed to a specific route.
+- Curiosity: what complete, dry east or west route can be verified and named without disturbing camp or crossing glass, water, drops, or wet approaches.

@@ -1,1 +1,1 @@
-Ashley holds at the four-bed camp with T.J., Justin, Cassie, and Carlos. Trust: 100/100. She rejects movement or trade until Justin names every dry step and all five agree directly.
+Ashley: trusted. Held beside the four beds and repeated the complete-route and direct-unanimity requirement. Trust: 100/100.

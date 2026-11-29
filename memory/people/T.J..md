@@ -1,1 +1,1 @@
-T.J. holds at the four-bed camp with Justin, Cassie, Carlos, and Ashley. Trust: 100/100. T.J. repeated the rule against east, west, southeast, and supply moves until Justin names every dry grass/dirt step and all five agree directly.
+T.J.: trusted. Directly restated the hold and the requirement for Justin to name every dry grass/dirt step and a final safe block before all five agree and move or trade. Trust: 100/100.
