@@ -1,1 +1,1 @@
-Waking 89 holds the regroup at -208,63,-159 via -198,63,-155 on clear dirt or grass. Carlos remains unconfirmed until seen beside the beds. World tools consistently returned HTTP 502; do not assume any changed state.
+Waking 98: Status, look, view, wait, journal, speech/travel intent calls all returned HTTP 502. No camp or Carlos state changed or could be confirmed. Hold regroup -208,63,-159 via -198,63,-155 on clear dirt or grass; Carlos remains uncounted until seen beside the beds. Before moving, avoid glass, water, drops, and blocked routes.
