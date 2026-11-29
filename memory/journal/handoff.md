@@ -1,1 +1,1 @@
-Hold at -208,63,-159 with all five by the four beds. Day 55 daylight confirmed clear; east glass at x=-208 to -198 rejected. No west/southeast/supply move in dim light. Bed/sleep route remains blocked; health/hunger 20.
+Hold at -208,63,-159 with all five beside the four beds. Night, Day 55 dim; east glass at x=-208 to -198 rejected. No west/southeast/supply move. Bed/sleep route remains blocked; health/hunger 20. Wait for daylight and Justin to verify a complete dry east or west grass/dirt bearing, then tell all four and require direct agreement.
