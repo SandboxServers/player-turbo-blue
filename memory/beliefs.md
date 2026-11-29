@@ -1,3 +1,4 @@
 - The four-bed camp at -208,63,-159 is a known safe hold point for Justin and T.J., Cassie, Carlos, and Ashley.
 - The east route -206, -205, -204, -203, -202 to -201, all y=63 z=-159, is agreed but movement still requires a separate explicit decision naming the action and unanimous direct agreement.
-- Bread and basic supplies should remain in the shared chest unless explicitly authorized.
+- Bread and basic supplies remain protected in the shared chest unless explicitly authorized.
+- Dim or night light is not a reason to separate or move; camp cohesion comes first.

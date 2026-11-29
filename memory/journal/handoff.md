@@ -1,1 +1,1 @@
-Day 69 ended safely at the four-bed camp. All five remained together; health and hunger 20/20. The east route is agreed but no separate movement or trade decision was authorized. Bread and supplies remain untouched.
+Day 69 held safely at the four-bed camp. All five remained together at 20/20. No movement or trade was authorized; preserve the agreed east route and bread reserve.
