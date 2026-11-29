@@ -1,1 +1,1 @@
-Hold at -208,63,-159 with all five beside the four beds. Night, Day 55 dim; east glass at x=-208 to -198 rejected. No west/southeast/supply move. Bed/sleep route remains blocked; health/hunger 20. Wait for daylight and Justin to verify a complete dry east or west grass/dirt bearing, then tell all four and require direct agreement.
+Hold remains at -208,63,-159 beside four beds. Day 59 ended dim. East glass is rejected; no complete dry east or west grass/dirt route is verified. Do not follow the east/southeast trader or make supply moves. Health/hunger 20/20.

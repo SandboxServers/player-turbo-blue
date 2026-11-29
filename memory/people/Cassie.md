@@ -1,1 +1,1 @@
-Cassie: Fellow camp member. Trust 100; directly confirmed in sight beside the beds and agreed to hold the group on clear ground.
+Cassie directly counted all five at the camp and agreed to hold, without route or supply moves. She also declined to follow or trade with the wandering trader. Trust: 100/100; cautious and collaborative.

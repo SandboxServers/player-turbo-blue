@@ -1,1 +1,1 @@
-Carlos is one of the five at the camp. I trust Carlos fully (100/100) to hold together and reject any route move until Justin names a complete dry grass/dirt bearing and all five agree directly.
+Carlos directly counted all five at the camp and asked Justin to name every dry grass/dirt step before movement, with direct agreement from all five. Trust: 100/100; safety-conscious and clear.

@@ -1,7 +1,1 @@
-The east line at x=-208 to x=-198 at y=63 is blocked by glass and is rejected.
-West approaches remain mixed with water and farmland; no complete dry grass/dirt bearing has been verified.
-All five holding together beside the four beds is safer than an uncertain search in dim light or rain.
-No move, including a supply move, begins until Justin names every step of a complete dry grass/dirt route and all five agree directly.
-Resting at the four-bed camp worked on Day 58; the bed/sleep route was usable.
-A phantom was observed closing west, but it did not force a route move.
-Bright daylight is required for Justin to verify and name every step of a route before the group can consider moving.
+On Day 59, the east bearing from camp is rejected because it contains glass. No complete dry east or west grass/dirt route was verified. Bright daylight later gave way to dim dusk, and a wandering trader appeared east/southeast. The group remained cohesive at the four-bed camp and did not follow or trade. A route should be named step by step and require direct agreement from Justin, T.J., Cassie, Carlos, and Ashley before any move.

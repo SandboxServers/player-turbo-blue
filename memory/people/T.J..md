@@ -1,1 +1,1 @@
-T.J. Johnson is a trusted camp member. Trust 100/100. He directly agreed to hold with Justin, Cassie, Carlos, and Ashley and to wait for Justin to name every dry grass/dirt step before any move.
+T.J. directly counted all five at the four-bed camp and agreed to hold until Justin named every dry grass/dirt step and all five agreed directly. Trust: 100/100; calm and safety-focused.

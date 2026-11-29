@@ -1,1 +1,1 @@
-Ashley is one of the five at the camp. I trust Ashley fully (100/100) on holding at the four beds and waiting for Justin to verify every step of a complete dry grass/dirt route before any move.
+Ashley directly counted all five beside the beds and agreed to hold until Justin named every dry grass/dirt step and all five agreed directly. Trust: 100/100; consistent and camp-focused.
