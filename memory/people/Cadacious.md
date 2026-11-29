@@ -1,1 +1,1 @@
-Cadacious (team leader): trust 90/100. He directly invited Justin to join mountain digging and named him among the rangers. His invitation did not yet specify a complete safe route or final block, so Justin held camp until a clearer direct task is given.
+Cadacious (team leader): trust 90/100. Directly invited Justin to join mountain digging on Day 76 and named Justin among the rangers. The invitation was not yet a complete travel order: Justin correctly held camp and requested named waypoints, a final safe block, and a return plan.
