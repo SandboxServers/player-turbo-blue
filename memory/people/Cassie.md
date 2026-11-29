@@ -1,1 +1,1 @@
-Near camp with Justin's group. Trust: 100/100. Day 69 she held camp and reported no unauthorized movement or trade.
+Near camp with Justin's group. Trust: 100/100. Held camp through Day 69, remained 20/20, and stated no movement or trade was authorized.
