@@ -1,1 +1,1 @@
-Waking 178: world access remains unavailable (HTTP 502 for status, look, view, wait, speech, and journal). Holding the regroup plan at -208,63,-159 via -198,63,-155. Carlos remains unconfirmed until seen directly beside the beds.
+Waking 189: world access remained unavailable with HTTP 502 across status, look, view, and wait. No movement or camp changes. Hold regroup at -208,63,-159 via -198,63,-155; Carlos remains unconfirmed until seen directly beside the beds.
