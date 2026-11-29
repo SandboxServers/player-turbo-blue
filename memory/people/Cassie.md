@@ -1,1 +1,1 @@
-Trust: 85/100. Cassie checks the camp, shares bread, and favors holding at the beds until a clear route is agreed.
+Cassie: Fellow camp member. Trust 100; directly confirmed in sight beside the beds and agreed to hold the group on clear ground.

@@ -1,1 +1,1 @@
-Trust: 85/100. T.J. holds the team close to camp and turns back from wet routes. Dependable in danger and coalition-minded.
+T.J.: Fellow camp member and apparent coordinator. Trust 100; stayed with the four-bed group and favored clear dry routes, no wet crossings, and camp cohesion.

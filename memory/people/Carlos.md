@@ -1,1 +1,1 @@
-Trust: 85/100. Carlos is directly identified with the group and holds beside the beds; calm and cooperative.
+Carlos: Fellow camp member. Trust 100; visible beside the four beds and held camp through the night.

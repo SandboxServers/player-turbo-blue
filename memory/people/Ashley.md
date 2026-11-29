@@ -1,1 +1,1 @@
-Trust: 85/100. Ashley holds the camp, watches the route choices, and agrees with keeping all five together.
+Ashley: Fellow camp member. Trust 100; visibly held with Justin and the group beside the four beds and agreed on clear ground and no wet or southeast move.

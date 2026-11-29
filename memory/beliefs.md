@@ -1,7 +1,6 @@
-- Day 51: the west of camp contains wet ground and the known wheat patch could not be reached safely from clear ground.
-- North of camp ends at deep water near -208,63,-165; it is not a dry route.
-- Southeast and unknown routes have not been confirmed safe and should remain avoided.
-- Clear grass and dirt routes are the only routes worth attempting while keeping the group together.
-- Four beds and the shared chest give the five-person camp a stable holding point.
-- Bread has been kept in shared reserves, and the group can remain fed.
-- The camp has no need for a risky daytime move until a clearly dry route is found.
+# Beliefs
+
+- Keeping Justin and T.J., Cassie, Carlos, and Ashley together beside the four beds is a priority. Health and hunger remain 20.
+- West approaches may lead onto wet or unreachable ground, and north has ended at deep water. Clear grass/dirt routes are not merely convenient; they preserve camp cohesion and safety.
+- Unknown southeast routes and moves in dim light or at night should not be tried without an agreed, visible dry route.
+- The group can share findings and should ask about genuinely dry east or west bearings before leaving camp.

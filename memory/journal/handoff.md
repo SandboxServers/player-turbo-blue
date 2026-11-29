@@ -1,1 +1,1 @@
-Waking 270, day 51 night. Justin is with T.J., Cassie, Carlos, and Ashley beside the four beds at -208,63,-159. Health and hunger 20. The west supply patch was wet and unreachable, and no southeast or unknown route was attempted. All five remain held at camp.
+Waking after day 51 night. All five remain at the four-bed camp, health and hunger 20. Do not move in dim light or onto wet/unknown routes. Tomorrow, look for and share a clear dry east or west grass/dirt bearing.
