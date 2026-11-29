@@ -1,1 +1,1 @@
-Day 79 rested safely at the four-bed camp near -208,63,-159/ -160. No complete ordered dry route, final safe block, or return plan arrived. Team is holding and no move or trade occurred.
+Day 79 ended in thunder and dim light at the four-bed camp. I held safely with no move or trade, and no complete route or final safe block was received. Supplies and bread remain untouched.
