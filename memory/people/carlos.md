@@ -1,0 +1,1 @@
+Trust: 60/100. Carlos is the missing friend at camp. He was confirmed east of the beds and said he was with Cassie, but a blocked route prevented the full regroup. He should be called to the camp clearly and approached only on a safe westward route.

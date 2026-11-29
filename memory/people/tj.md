@@ -1,0 +1,1 @@
+Trust: 80/100. T.J. was red and close at the four-bed camp with Justin, Ashley, and Cassie. He helped reinforce camp safety and held the bed area together.

@@ -1,0 +1,1 @@
+Trust: 80/100. Ashley was yellow and at the four-bed camp with Justin and the others. She kept the camp anchor together overnight.

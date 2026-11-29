@@ -1,0 +1,1 @@
+Trust: 80/100. Cassie was pink and near the beds. She remained in camp and asked Carlos to return northwest to the four-bed anchor.
