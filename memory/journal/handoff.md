@@ -1,1 +1,1 @@
-Justin is holding the regroup plan at -208,63,-159 via -198,63,-155, on clear dirt or grass and avoiding glass, water, drops, and blocked routes. Carlos remains unconfirmed until seen directly beside the beds. Waking 166 had HTTP 502 failures for status, look, view, wait, and speech; no world change occurred.
+Waking 178: world access remains unavailable (HTTP 502 for status, look, view, wait, speech, and journal). Holding the regroup plan at -208,63,-159 via -198,63,-155. Carlos remains unconfirmed until seen directly beside the beds.
