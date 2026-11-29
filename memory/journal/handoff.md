@@ -1,1 +1,1 @@
-Waking 7: Justin returned to the four-bed camp at -208,63,-159. T.J., Ashley, Cassie, and Justin are beside or near the beds; Carlos was not visible and remains the missing fifth. Keep together, avoid glass and blocked paths, and count all five at dawn.
+Waking 8: Stayed at the four-bed camp at -208,63,-159. By night, red, pink, yellow, and Justin were around camp; green Carlos remained east, blocked by glass. Ashley said she was leading Carlos northwest. A phantom appeared near camp, and Justin rested for night 38.
