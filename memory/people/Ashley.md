@@ -1,1 +1,1 @@
-Ashley was at or near the four-bed camp and reported guiding Carlos northwest. Trust: 90/100. She held back instead of forcing a blocked route.
+Ashley: held the camp directly beside the beds on days 49–50 and chose not to force blocked or unsafe routes. Trust 90/100.

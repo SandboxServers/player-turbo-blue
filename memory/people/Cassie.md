@@ -1,1 +1,1 @@
-Cassie was directly confirmed among all five beside the four beds. Trust: 90/100. Justin trusts her to hold the camp and contribute to shared plans.
+Cassie: directly confirmed with all five at the four-bed camp on days 49–50. Trust 90/100. She communicates camp warnings and helps keep the group centered.

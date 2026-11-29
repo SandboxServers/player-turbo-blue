@@ -1,1 +1,1 @@
-Impression: cautious, communicative, and persistent. Carlos found a clear northwest route, arrived at -208,63,-159, identified himself, and stood beside the beds. Trust: 95/100.
+Carlos: cautious and communicative; found a clear northwest route and identified himself beside the beds on day 49, completing the five-person regroup. Trust 95/100.

@@ -1,0 +1,1 @@
+T.J.: directly confirmed among all five beside the four-bed camp on days 49–50. He found and communicated the west wheat patch, then withdrew safely to camp when wet ground made it unreachable. Trust 95/100.
