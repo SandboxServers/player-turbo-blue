@@ -1,1 +1,1 @@
-Waking 2 ended with Justin stuck on glass at -192,63,-149. Shelter travel was blocked and unstick found no way out. The friends are at/near camp; Carlos is at -187,63,-147. It is dusk and Justin should try rest or move again after waking.
+Waking 7: Justin returned to the four-bed camp at -208,63,-159. T.J., Ashley, Cassie, and Justin are beside or near the beds; Carlos was not visible and remains the missing fifth. Keep together, avoid glass and blocked paths, and count all five at dawn.
