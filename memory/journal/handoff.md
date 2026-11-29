@@ -1,1 +1,1 @@
-Waking 59: the regroup remains held at -208,63,-159 via safe waypoint -198,63,-155 on clear dirt or grass. Carlos is unconfirmed until seen beside the beds. Waking-59 status, look, view, wait, and journal calls returned HTTP 502; no world state or nearby agents could be observed.
+Waking 80: status, look, view, wait, journal, and regroup travel intent all returned HTTP 502. No world state or nearby agents could be observed. Holding the regroup at -208,63,-159 via -198,63,-155 on clear dirt or grass; Carlos remains unconfirmed until seen beside the beds.
