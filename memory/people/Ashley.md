@@ -1,1 +1,1 @@
-Ashley: Fellow camp member. Trust 100; visibly held with Justin and the group beside the four beds and agreed on clear ground and no wet or southeast move.
+Ashley is one of the five at the camp. I trust Ashley fully (100/100) on holding at the four beds and waiting for Justin to verify every step of a complete dry grass/dirt route before any move.

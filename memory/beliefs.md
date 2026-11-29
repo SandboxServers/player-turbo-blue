@@ -1,4 +1,6 @@
-The east line between x=-208 and x=-198 at y=63 is blocked by glass and is rejected.
-All five holding together beside the four beds is safer than an uncertain search in rain or dim light.
-Do not move until every step of a route is dry grass/dirt and all five agree directly.
-The bed/sleep route was previously blocked, though dusk rest later slept 1 of 5.
+The east line at x=-208 to x=-198 at y=63 is blocked by glass and is rejected.
+West approaches remain mixed with water and farmland; no complete dry grass/dirt bearing has been verified.
+All five holding together beside the four beds is safer than an uncertain search in dim light or rain.
+No move, including a supply move, begins until Justin names every step of a complete dry grass/dirt route and all five agree directly.
+Resting at the four-bed camp worked on Day 58; the bed/sleep route was usable.
+A phantom was observed closing west, but it did not force a route move.

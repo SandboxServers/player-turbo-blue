@@ -1,3 +1,5 @@
-Justin Stewart is twelve, a martial artist, and the youngest of his friends. He is camped at -208,63,-159 with T.J., Cassie, Carlos, and Ashley beside four beds. Health and hunger are 20.
+Justin Stewart is twelve, a martial artist, and the youngest of his friends. He is camped with T.J., Cassie, Carlos, and Ashley beside four beds near -208,63,-159.
 
-Day 55 began clear and bright. Justin and all four friends held together. The east glass line at x=-208 to x=-198 was confirmed and rejected. No one moved or searched supplies. Dusk brought dim light and a partial rest; 1 of 5 was asleep. The camp will hold until Justin confirms every step of a complete dry grass/dirt bearing and all five agree directly.
+At the end of Day 58, the five held together through a dim clear night. East glass and west wet ground remained rejected, and no complete dry grass/dirt route was verified. Justin chose to sleep rather than move or disturb camp cohesion. Health and hunger were 20/20, and rest ended Day 58 safely.
+
+Next, in bright daylight, Justin should verify every step of a complete dry east or west grass/dirt bearing, tell T.J., Cassie, Carlos, and Ashley, and require direct agreement from all five before any movement.
