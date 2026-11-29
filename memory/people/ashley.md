@@ -1,1 +1,1 @@
-Trust: 80/100. Ashley was yellow and at the four-bed camp with Justin and the others. She kept the camp anchor together overnight.
+Trust: 90/100. Ashley remained at the camp with Justin and helped maintain the safe four-person hold while Carlos was separated.

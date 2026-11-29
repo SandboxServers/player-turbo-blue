@@ -1,1 +1,1 @@
-Trust: 80/100. Cassie was pink and near the beds. She remained in camp and asked Carlos to return northwest to the four-bed anchor.
+Trust: 90/100. Cassie is careful at the camp and actively directed Carlos toward clear ground while preserving the direct-sight count.

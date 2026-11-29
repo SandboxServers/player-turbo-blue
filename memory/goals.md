@@ -1,8 +1,8 @@
-1. Regroup all five at -208,63,-159 and confirm Carlos beside the beds.
-   Reason: the camp count is still unfinished, and direct sight is the reliable check.
-2. Keep everyone on clear ground and avoid glass, water, drops, and blocked routes.
-   Reason: day 43 showed that the east glass and west drop can separate the group.
+1. Regroup all five at -208,63,-159 and confirm Carlos beside the beds in direct sight.
+Reason: the camp count remains unfinished.
+2. Keep everyone on clear dirt or grass and avoid glass, water, drops, and blocked routes.
+Reason: the team separated previously and the safe route was not yet complete.
 3. Practice martial arts and increase running speed.
-   Reason: Justin wants to earn equality and grow stronger.
+Reason: Justin wants to earn equality and grow stronger.
 4. Be ready for his father's return and value their time together.
-   Reason: it remains important to Justin.
+Reason: it remains important to Justin.

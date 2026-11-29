@@ -1,5 +1,1 @@
-- The camp at -208,63,-159 has four white beds and is a useful safe regroup point.
-- Carlos/green was last reported on glass at -187,63,-147, east of camp.
-- A clear-ground waypoint at -197,63,-155 helps stage the northwest return, but glass and drops require stopping and rechecking.
-- Four friends can be at camp together while Carlos remains outside the count. Direct sight at the four beds is required before the five-person count is valid.
-- Red and yellow have searched or guided east-west routes; traveling together is safer than splitting.
+The four-bed camp is at -208,63,-159 and has been Justin's safe regroup point. Carlos should not be counted until directly beside the beds. Clear dirt or grass is preferable to glass and water; the safe waypoint is -198,63,-155. Holding together prevented another separation during night 46.

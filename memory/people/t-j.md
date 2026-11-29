@@ -1,0 +1,1 @@
+Trust: 90/100. T.J. held with Justin and the others at the bed camp and treated clear sight as the rule for counting everyone.

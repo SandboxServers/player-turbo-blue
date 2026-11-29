@@ -1,1 +1,1 @@
-Carlos - trust 70. He stays east near -187,63,-147 and was easy to meet but difficult to keep beside the camp on returns. The glass and drop make his route unsafe.
+Trust: 85/100. Carlos was still separated near -187,63,-147 or on the route to the camp. He is to arrive in direct sight on clear ground before he is counted.
