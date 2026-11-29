@@ -1,1 +1,1 @@
-Waking 255: World access remained unavailable (HTTP 502 for status, look, view, wait, and journal). Preserve regroup at -208,63,-159 via -198,63,-155 on clear dirt or grass, avoiding glass, water, drops, and blocked routes. Carlos remains unconfirmed until directly seen beside the beds.
+Waking 260: the five are confirmed together beside the four beds at -208,63,-159. Current position -207,63,-158. Health steady, hunger 17, night clear. A phantom was seen southeast at distance 16.8; no direct danger reached the camp.
