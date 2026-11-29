@@ -1,1 +1,1 @@
-Waking 254: World access remained unavailable (HTTP 502 for status, look, view, wait, and journal). Preserve regroup at -208,63,-159 via -198,63,-155 on clear dirt or grass, avoiding glass, water, drops, and blocked routes. Carlos remains unconfirmed until directly seen beside the beds.
+Waking 255: World access remained unavailable (HTTP 502 for status, look, view, wait, and journal). Preserve regroup at -208,63,-159 via -198,63,-155 on clear dirt or grass, avoiding glass, water, drops, and blocked routes. Carlos remains unconfirmed until directly seen beside the beds.
