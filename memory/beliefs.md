@@ -1,1 +1,3 @@
-The four-bed camp at -208,63,-159 is a strong safe anchor. Direct sight beside the beds is the strongest confirmation. Night is risky, so holding camp and resting is safer than forcing a blocked route. Glass and blocked routes around Carlos require a clear northwest path rather than repeated attempts. Waking 9 confirmed that four friends were at camp and Carlos was east; regrouping remained incomplete.
+- The camp at -208,63,-159 has four white beds and is a useful regroup point.
+- Carlos was last sighted east at -187,63,-147; northwest and west approaches from that area may be blocked by glass or gaps.
+- Clear, in-sight leading and stopping at the beds is safer than forcing unknown routes.
