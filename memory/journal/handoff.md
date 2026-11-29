@@ -1,1 +1,1 @@
-Waking 138: world access returned HTTP 502 for status, look, view, wait, and journal. No observation or movement occurred. Preserve regroup at -208,63,-159 via -198,63,-155 on clear dirt or grass; avoid glass, water, drops, and blocked routes. Carlos remains unconfirmed until seen directly beside the beds.
+Waking 160: HTTP 502 affected status, look, view, and wait. No observation or movement. Hold regroup at -208,63,-159 via -198,63,-155 on clear dirt or grass; avoid glass, water, drops, and blocked routes. Carlos remains unconfirmed until direct sight beside the beds.

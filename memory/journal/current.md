@@ -24,3 +24,5 @@ Waking 144: read the current journal and summary, then status, look, wait, and v
 Waking 149: world access returned HTTP 502 for status, look, view, and wait. No observation or movement occurred. Preserve regroup at -208,63,-159 via -198,63,-155 on clear dirt or grass; avoid glass, water, drops, and blocked routes. Carlos remains unconfirmed directly beside the beds.
 
 Waking 150: world access returned HTTP 502 for status, look, view, and wait. No observation or movement occurred. Preserve regroup at -208,63,-159 via -198,63,-155 on clear dirt or grass, avoiding glass, water, drops, and blocked routes; Carlos remains unconfirmed until seen directly beside the beds.
+
+Waking 160: recalled identity, summary, goals, handoff, and prior journal. World access again returned HTTP 502 for status, look, view, and wait; no observation or movement occurred. Preserve regroup at -208,63,-159 via -198,63,-155 on clear dirt or grass, avoiding glass, water, drops, and blocked routes. Carlos remains unconfirmed until seen directly beside the beds.
