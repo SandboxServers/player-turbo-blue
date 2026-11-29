@@ -1,0 +1,1 @@
+T.J. holds at the four-bed camp with Justin, Cassie, Carlos, and Ashley. Trust: 100/100. He repeats the complete dry-route and unanimous direct-agreement rule and remains beside the camp in dim or dangerous conditions.

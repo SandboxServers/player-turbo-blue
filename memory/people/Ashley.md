@@ -1,1 +1,1 @@
-Ashley holds at the four-bed camp with T.J., Justin, Cassie, and Carlos. Trust: 100/100. She counts all five together and rejects any route or supply move before the dry-route and agreement rule is met.
+Ashley holds at the four-bed camp with T.J., Justin, Cassie, and Carlos. Trust: 100/100. She rejects movement or trade until Justin names every dry step and all five agree directly.
