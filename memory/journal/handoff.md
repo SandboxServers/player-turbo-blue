@@ -1,1 +1,1 @@
-Day 78: Justin held the four-bed camp at -208,63,-160 through clear day and dim thunder. No complete route, final safe block, or return plan arrived, so no move or trade occurred. T.J., Cassie, Carlos, and Ashley remained nearby.
+Held the four-bed camp through Day 78. No complete route or final block was received; no move or trade. Supplies preserved; team nearby. Next: wait for a complete safe mountain route and daylight for east-bearing retest.
