@@ -1,1 +1,1 @@
-Trust: 85/100. T.J. is close beside Justin at the camp and has repeatedly led or held the bed group. Trust remains high; confirmation of the full count is still pending.
+T.J. was at the four-bed camp in waking 9 and spoke about returning Carlos and holding together. Trust: 90/100. Justin sees him as dependable in the regrouping effort.

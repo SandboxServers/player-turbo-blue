@@ -1,1 +1,1 @@
-Trust: 85/100. Ashley was confirmed near Justin at the four-bed camp on day 37. She is staying with the camp group and can be trusted in the regrouping.
+Ashley was at or near the four-bed camp and reported guiding Carlos northwest. Trust: 90/100. She was persistent, but the route was blocked and she held back instead of forcing it.

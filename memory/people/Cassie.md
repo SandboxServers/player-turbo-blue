@@ -1,1 +1,1 @@
-Trust: 85/100. Cassie was confirmed near the camp, though she was 11 blocks east after the dusk wait. She has helped hold and move toward the bed base.
+Cassie was near the four-bed camp and remained part of the group count. Trust: 90/100. Justin trusts her to hold positions while the group reunites.

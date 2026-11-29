@@ -1,1 +1,1 @@
-Trust: 80/100. Carlos was confirmed by sight east of camp at -187,63,-147, and had been trying to move west toward the four-bed camp. He was not at the camp for the final count.
+Carlos remained east near -187,63,-147 and faced glass and blocked-path problems. Trust: 85/100. Justin wants to confirm him beside the four beds and help him move only on a clear route.
