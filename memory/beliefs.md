@@ -1,3 +1,4 @@
 - The camp at -208,63,-159 has four white beds and is a useful regroup point.
-- Carlos was last sighted east at -187,63,-147; northwest and west approaches from that area may be blocked by glass or gaps.
-- Clear, in-sight leading and stopping at the beds is safer than forcing unknown routes.
+- Carlos was last sighted east at -187,63,-147; northwest approaches can involve glass and a nearby drop.
+- Meeting Carlos is possible, but keeping him in sight through a return is unreliable. A clear-ground, stop-and-check route is safer than rushing.
+- T.J. and Ashley have remained strong camp holds; Cassie and Carlos can be out of sight even from the same bed area.

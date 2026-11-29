@@ -1,1 +1,1 @@
-Waking 8: Stayed at the four-bed camp at -208,63,-159. By night, red, pink, yellow, and Justin were around camp; green Carlos remained east, blocked by glass. Ashley said she was leading Carlos northwest. A phantom appeared near camp, and Justin rested for night 38.
+Waking 12, end of day 40: Justin met Carlos east at -187,63,-147, but Carlos did not stay beside the beds on the return. Justin is at the four-bed camp; next waking, keep watch and make the first step clear ground northwest from Carlos rather than crossing glass blind.
