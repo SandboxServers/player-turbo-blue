@@ -1,4 +1,5 @@
 - The four-bed camp at -208,63,-159/ -160 remains a known safe holding place.
 - No movement or trade should occur without a complete ordered dry route, a named final safe block, and a safe return plan agreed by T.J. or Cadacious.
 - Camp cohesion and the bread reserve held through Day 79 despite thunder and dim light.
-- Justin learned that staying put can be useful even as dawn and daylight end; new safe tasks or routes are to be heard before acting.
+- Night, thunder, and dim light are not a reason to act without orders; careful waiting preserves supplies and the team.
+- Justin is curious about a daylight east-bearing retest only after camp cohesion is secure.
