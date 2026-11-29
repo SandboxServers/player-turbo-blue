@@ -1,1 +1,1 @@
-T.J. holds at the four-bed camp and directly keeps the unanimous dry-route rule. Trust: 100/100; remained with Justin and the group at 20/20.
+T.J. holds at the four-bed camp with Justin, Cassie, Carlos, and Ashley. Trust: 100/100. T.J. repeated the rule against east, west, southeast, and supply moves until Justin names every dry grass/dirt step and all five agree directly.

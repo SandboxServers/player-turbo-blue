@@ -1,5 +1,6 @@
 - The five-person camp remains beside four beds near -208,63,-159.
-- Day 60 stayed bright until dusk; health and hunger held 20/20.
+- Day 60 stayed safe through dusk; health and hunger held 20/20, and waking 294 began in dim night.
 - No complete dry east or west grass/dirt route has been verified.
 - Glass was confirmed around the south-west and south-east approaches; the east/south-east trader and llamas are ignored.
 - Movement requires a complete dry step-by-step route named by Justin and direct agreement from all five.
+- Next curiosity: what dry ground is visible by daylight, and whether a safe short bearing can be surveyed without a move.

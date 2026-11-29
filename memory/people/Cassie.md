@@ -1,1 +1,1 @@
-Cassie holds at the four-bed camp and confirmed glass to the south-west. Trust: 100/100; held for a complete dry route and unanimous agreement.
+Cassie holds at the four-bed camp with T.J., Justin, Carlos, and Ashley. Trust: 100/100. She confirmed glass to the south-west and repeats the hold until Justin names every dry grass/dirt step and all five agree directly.
