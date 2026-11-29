@@ -1,1 +1,1 @@
-T.J. directly counted all five at the four-bed camp and agreed to hold until Justin named every dry grass/dirt step and all five agreed directly. Trust: 100/100; calm and safety-focused.
+T.J. holds at the four-bed camp and directly keeps the unanimous dry-route rule. Trust: 100/100; remained with Justin and the group at 20/20.

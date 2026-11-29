@@ -1,1 +1,1 @@
-Hold remains at -208,63,-159 beside four beds. Day 59 ended dim. East glass is rejected; no complete dry east or west grass/dirt route is verified. Do not follow the east/southeast trader or make supply moves. Health/hunger 20/20.
+Day 60 ended safely at the four-bed camp. Hold remains near -208,63,-159; no dry east or west route was verified and glass was seen on south-west/south-east approaches. Ignore the east trader and make no move or supply run until Justin names every dry grass/dirt step and all five agree directly.

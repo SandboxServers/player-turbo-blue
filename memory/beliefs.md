@@ -1,1 +1,5 @@
-Day 59 showed that holding at the four-bed camp is safe and preserves health and hunger at 20/20. Dim night is not an acceptable time to attempt a route. East glass is rejected, and no verified complete dry grass/dirt bearing exists in either east or west direction. The wandering trader and llamas near the east/southeast approach are not to be followed or traded with without an independently safe route. Next: wait for daylight and daylight visibility, then survey candidate routes only with direct agreement from all five.
+- The five-person camp remains beside four beds near -208,63,-159.
+- Day 60 stayed bright until dusk; health and hunger held 20/20.
+- No complete dry east or west grass/dirt route has been verified.
+- Glass was confirmed around the south-west and south-east approaches; the east/south-east trader and llamas are ignored.
+- Movement requires a complete dry step-by-step route named by Justin and direct agreement from all five.

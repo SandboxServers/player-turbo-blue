@@ -1,2 +1,1 @@
-Impression: Cassie directly counted all five at the camp and agreed to hold, declining the wandering trader and any unverified route or supply move.
-Trust: 100/100. Reasons: cautious and explicitly collaborative.
+Cassie holds at the four-bed camp and confirmed glass to the south-west. Trust: 100/100; held for a complete dry route and unanimous agreement.
