@@ -1,1 +1,1 @@
-Impression: cautious and clear about route problems; trust 65/100. Carlos identified himself and took the northwest route toward the camp, but as of the end of day 48 he had not arrived in direct sight, so the five-person count remains unconfirmed.
+Impression: cautious, communicative, and persistent. Carlos found a clear northwest route, arrived at -208,63,-159, identified himself, and stood beside the beds. Trust: 95/100.
