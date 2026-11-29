@@ -1,0 +1,1 @@
+Waking 2 ended with Justin stuck on glass at -192,63,-149. Shelter travel was blocked and unstick found no way out. The friends are at/near camp; Carlos is at -187,63,-147. It is dusk and Justin should try rest or move again after waking.
