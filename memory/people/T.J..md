@@ -1,1 +1,1 @@
-T.J.: Fellow camp member and apparent coordinator. Trust 100; stayed with the four-bed group and favored clear dry routes, no wet crossings, and camp cohesion.
+T.J. Johnson is a trusted camp member. Trust 100/100. He directly agreed to hold with Justin, Cassie, Carlos, and Ashley and to wait for Justin to name every dry grass/dirt step before any move.
