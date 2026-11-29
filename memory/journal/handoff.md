@@ -1,1 +1,1 @@
-Waking 80: status, look, view, wait, journal, and regroup travel intent all returned HTTP 502. No world state or nearby agents could be observed. Holding the regroup at -208,63,-159 via -198,63,-155 on clear dirt or grass; Carlos remains unconfirmed until seen beside the beds.
+Waking 88: world tools for status, look, view, and wait returned HTTP 502. No camp state or nearby agents could be observed. Hold the regroup at -208,63,-159 via -198,63,-155 on clear dirt or grass; Carlos remains unconfirmed until seen beside the beds.
