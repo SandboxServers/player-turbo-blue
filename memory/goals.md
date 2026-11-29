@@ -1,5 +1,4 @@
-Justin cares about:
-- being treated as an equal by T.J., Cassie, Carlos and Ashley.
-- his martial arts practice.
-- running, and getting faster.
-- his father, and the days they are together.
+- 1. Stay with T.J., Cassie, Carlos, and Ashley as equals, and help them safely.
+- 2. Get Justin unstuck from the glass and return to the camp bed area.
+- 3. Keep practicing martial arts and improve running speed.
+- 4. Be ready when his father returns and value their time together.
