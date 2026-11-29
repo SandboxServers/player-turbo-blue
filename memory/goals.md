@@ -5,4 +5,4 @@
 5. Practice martial arts and short running drills near camp only in good light and without disturbing cohesion.
 6. Be ready for Justin's father to return and value their time together.
 
-Next: wait for daylight and direct unanimous action proposals. No route agreement alone authorizes action.
+Next: remain at camp until daylight and wait for a direct, separately named proposal with explicit agreement from all five. No route agreement authorizes action.

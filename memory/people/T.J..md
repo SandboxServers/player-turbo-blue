@@ -1,1 +1,1 @@
-Trust: 100/100. T.J. held at the four beds with all five on Day 70 and repeatedly supported waiting on separate, unanimous authorization before movement or trade.
+Trust: 100/100. Held the four-bed camp with Justin and the team through the rainy night and respected the separate unanimous-action rule.
