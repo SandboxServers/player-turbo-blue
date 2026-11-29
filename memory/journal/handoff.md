@@ -1,1 +1,1 @@
-Day 43 night: Justin is at the four-bed camp with Cassie, Ashley, and T.J.; Carlos is held at -187,63,-147. At dawn, regroup on clear ground and confirm all five together. Avoid glass, water, west drops, and blocked routes.
+Day 46 night: Justin is with T.J., Cassie, and Ashley at the four-bed camp -208,63,-159. Carlos is still separated near -187,63,-147 and has not reached direct sight. Keep the count at four until Carlos is beside the beds on clear ground; avoid glass, water, drops, and blocked routes. Resume at dawn.
