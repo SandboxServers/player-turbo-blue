@@ -1,1 +1,1 @@
-Day 79 ended at the four-bed camp at -208,63,-159/ -160 in thunder and dim light. Justin made no move or trade; no complete dry route, final safe block, or safe return plan arrived. Supplies remain untouched. Hold camp and await direct leadership or a complete safe route.
+Day 79 ended safely at the four-bed camp at -208,63,-159/-160 in thunder and dim light. Justin made no move or trade; no complete dry route, final safe block, or safe return plan arrived. Supplies remain untouched. Hold camp and await direct leadership or a complete safe route.

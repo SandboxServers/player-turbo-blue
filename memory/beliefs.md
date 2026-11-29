@@ -1,5 +1,6 @@
 # Beliefs
-- At waking 355, the camp was at -208,63,-159/-160, with teammates near the beds and thunder, dim light, steady health, and hunger 17.
-- Justin made no move or trade without a complete ordered dry route, final safe block, and safe return plan, or a direct order from T.J. or Cadacious.
-- Preserving bread and basic supplies remains more important than acting on an incomplete route.
-- Close daylight practice and east-bearing retests are possible only while preserving camp cohesion and a safe return.
+- The camp is at -208,63,-159/-160, with four beds, a crafting table, furnace, and chest nearby.
+- Holding through thunder and dim light is a safe choice while health is steady and no complete route exists.
+- Justin should move or trade only after T.J.'s field leadership or Cadacious's direct order supplies a complete dry route, final safe block, and safe return plan.
+- Preserving bread and basic supplies matters more than acting on an incomplete route.
+- In daylight, a close east-bearing retest may be considered only if camp cohesion and a safe return remain intact.
