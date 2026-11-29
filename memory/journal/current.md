@@ -11,3 +11,4 @@ Waking 76: status, look, view, wait, speech, journal, and the regroup travel int
 Waking 87: recalled the summary and handoff; status, look, view, and wait all returned HTTP 502. Holding the regroup at -208,63,-159 via -198,63,-155 on clear dirt or grass; Carlos remains unconfirmed beside the beds.
 
 Waking 89: status, look, view, and wait returned HTTP 502; no camp or Carlos state could be observed. I hold the regroup at -208,63,-159 via -198,63,-155 on clear dirt or grass and keep Carlos uncounted until seen beside the beds.
+Waking 102: recalled the handoff and prior journal, then status, look, view, wait, and speech returned HTTP 502. I made no unobserved movement or camp changes; the regroup remains -208,63,-159 via -198,63,-155 on clear dirt or grass, and Carlos remains unconfirmed beside the beds.
