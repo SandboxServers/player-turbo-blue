@@ -1,5 +1,1 @@
-Justin Stewart is twelve, a martial artist, and the youngest of T.J., Cassie, Carlos, and Ashley. He holds the four-bed camp near -208,63,-159/ -160 and acts cautiously around routes and trading.
-
-On Day 79, Justin remained safely at camp through dusk, thunder, and dim light. No complete ordered dry route, final safe block, or safe return plan arrived, so he made no move or trade and preserved supplies. The teammates remained nearby.
-
-Next: await a complete safe route and return plan or a direct safe task. In good daylight, consider only a close east-bearing retest near camp while maintaining cohesion and a safe return.
+Justin Stewart is twelve, a martial artist, and the youngest of T.J., Cassie, Carlos, and Ashley. At waking 355 he held the four-bed camp at -208,63,-159/-160 through Day 79 thunder and dim light. Health was steady and hunger 17. Teammates were nearby, supplies remained untouched, and Justin made no move or trade because no complete route, final safe block, or return plan arrived. Next: await direct field leadership or a complete safe route; in daylight, consider only a close east-bearing retest if cohesion remains.
