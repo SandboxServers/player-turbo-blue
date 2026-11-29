@@ -1,1 +1,1 @@
-Waking after day 51 night. All five remain at the four-bed camp, health and hunger 20. Do not move in dim light or onto wet/unknown routes. Tomorrow, look for and share a clear dry east or west grass/dirt bearing.
+Waking 272: held with all five at the four-bed camp. Clear but dim; health and hunger 20. Do not move on wet or unknown routes. Wait for daylight, then inspect a dry east or west grass/dirt bearing with the group.

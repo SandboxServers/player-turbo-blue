@@ -1,5 +1,5 @@
 Justin Stewart is twelve, a martial artist, and the youngest of his friends. He is camped at -208,63,-159 with T.J., Cassie, Carlos, and Ashley beside four beds, a chest, crafting table, and furnace. Health and hunger are 20.
 
-Day 51 ended safely in clear conditions. The west patch proved wet and unreachable, and north ended at deep water. No southeast or unknown route was attempted. The new waking, 271, began at night, dim and clear, with all five together; Justin held camp rather than fracture the group.
+Day 51 ended with the five held together in clear, dim conditions. West approaches proved wet or unreachable, north reached deep water, and no southeast or unknown route was tried.
 
-Justin values running, martial practice, bread and basic supplies, and his father’s return. His immediate priority is to find genuinely dry east or west grass/dirt routes in bright light, share findings with all four friends, and keep the five together.
+Immediate priorities are to wait for good light, identify a genuinely dry east or west grass/dirt bearing, tell the friends what is found, keep bread in the shared reserve, and avoid any move that fragments the group.
