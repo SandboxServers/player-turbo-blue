@@ -1,1 +1,1 @@
-The four-bed camp is at -208,63,-159 and has been Justin's safe regroup point. Carlos should not be counted until directly beside the beds. Clear dirt or grass is preferable to glass and water; the safe waypoint is -198,63,-155. Holding together prevented another separation during night 46.
+The bed camp is at -208,63,-159. Clear grass and dirt routes were safe during the regroup; glass and drops should be avoided. Carlos's arrival is confirmed only when seen directly beside the beds. Carlos reported blocked approaches from -187,63,-147 and chose a new northwest route.

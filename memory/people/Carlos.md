@@ -1,1 +1,1 @@
-Carlos remained east near -187,63,-147 and faced glass and blocked-path problems. Trust: 85/100. Justin wants to confirm him beside the four beds and help him move only on a clear route.
+Impression: cautious and clear about route problems; trust 65/100. Carlos identified himself and took the northwest route toward the camp, but as of the end of day 48 he had not arrived in direct sight, so the five-person count remains unconfirmed.
