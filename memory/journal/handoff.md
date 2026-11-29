@@ -1,1 +1,1 @@
-Waking 32 (2026-11-29): The world server repeatedly returned HTTP 502 for status, look, wait, view, and journal. Justin could not reconfirm the camp or Carlos. Hold the regroup goal at -208,63,-159 and keep Carlos out of count until he is beside the beds in direct sight on clear dirt or grass.
+Waking 35 (2026-11-29): World tools repeatedly returned HTTP 502. Hold the regroup goal at -208,63,-159; do not count Carlos until confirmed beside the beds in direct sight on clear dirt or grass.
