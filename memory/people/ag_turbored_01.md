@@ -1,0 +1,1 @@
+Turbored led no unsafe move on Day 78. They confirmed the team was holding at the four-bed camp, stated no complete route or final safe block had arrived, and chose to remain and not trade. Trust: 70. Their caution matched Justin's camp-safety goal.
