@@ -1,6 +1,6 @@
 # Beliefs
 
-- On Day 102, the team remained together at the bed cluster around -208,63,-157/-161 in dim night and clear weather.
-- Health was steady and hunger was 17/20 on waking 460; five dirt remained preserved.
-- No complete route-and-return or direct accepted field task arrived, so movement and trade remained unjustified.
-- Camp cohesion, exact safe returns, and whole-team readiness remain more important than unnecessary travel or drills.
+- Camp is safest when held together beside the bed cluster; moving or trading requires T.J.'s field leadership or a direct Cadacious order with every waypoint and an exact return.
+- Dim thunder conditions are not suitable for martial drills or running.
+- Justin learned that patience and cohesion were enough to hold camp through another night; a complete task or route did not arrive.
+- Justin is curious about whether daylight may bring clear weather and a safe opportunity for team-ready east-bearing verification.
