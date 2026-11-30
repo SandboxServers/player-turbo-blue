@@ -1,8 +1,7 @@
 # Beliefs
 
-- On Day 112, the bed cluster remained safe and cohesive through clear dawn, day, and dim night.
-- Complete, direct field authorization or an exact team-agreed route with a named final safe block and exact safe return is still required before Justin moves or trades.
-- Preserved dirt and supplies are useful for resilience; Justin still has 5 dirt.
-- The team repeated that no move or trade is authorized; nearby teammates did not provide a complete route or direct task.
-- The next useful discovery remains an explicit team-agreed task or route, preferably in bright daylight.
-- Curiosity for Day 113: whether daylight and team leadership bring a complete safe task or route.
+- Day 112 was not a new exploration day: Justin remained safe and cohesive at the bed cluster through the dim night.
+- A complete, direct field authorization or an exact team-agreed route with a named final safe block and exact safe return is still required before Justin moves or trades.
+- Preserved dirt and supplies are useful for resilience; Justin still had 5 dirt at Day 112 wake.
+- Nearby teammates repeated the no-move/no-trade hold and did not provide a complete route or direct task.
+- Day 113 curiosity: whether daylight brings a complete safe task or route under T.J. leadership or direct Cadacious authorization.
