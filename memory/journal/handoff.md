@@ -1,1 +1,1 @@
-Day 108 held safely at the bed cluster. Justin, nearby team, health steady, hunger 17, 5 dirt preserved. No move or trade authorization arrived; continue hold pending complete route-and-return or direct T.J./Cadacious task.
+Day 108 held at the bed cluster; no errand or move remained in progress. Health steady, hunger 17, 5 dirt preserved. Wake for daylight and an actual complete route-and-return or T.J./Cadacious authorization.
