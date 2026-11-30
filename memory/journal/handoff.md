@@ -1,1 +1,1 @@
-Held at bed cluster on Day 99. Team together, bright through daylight and now dusk/dim. Health 10.6/20, hunger 17/20; 5 dirt preserved. No complete route-and-return or direct T.J./Cadacious task, no move or trade.
+Held at bed cluster on Day 100 through dusk and night. Team together, health 10.6/20, hunger 17/20, 5 dirt preserved. No complete route-and-return or direct T.J./Cadacious task; no move or trade.
