@@ -1,9 +1,7 @@
 # Beliefs
-- A nearby bed cluster, food plots and shelter provide a stable hold point.
-- T.J.’s field leadership or a direct Cadacious order is required for any move or trade, plus every waypoint and an exact safe return.
-- Five dirt and basic supplies remained preserved through Day 109.
-- The team stayed close at the bed cluster, but camp talk does not prove every member is together.
-- Vague requests do not justify movement or trade.
-- Bright daylight can change quickly to dusk and dim night; martial practice and running belong only in good light and without losing cohesion.
-- Sleeping through rain or darkness is safer than wandering without an authorized route and return.
-- On Day 109, clear daylight gave way to dimness, and the safe choice was to hold the cluster and end the day there.
+
+- A complete route or direct Cadacious/T.J. authorization is required before Justin moves or trades.
+- The bed-cluster camp at roughly (-191,63,-146) is the held safe position for Justin and the team.
+- Dim or dangerous conditions are not a time for martial practice or running drills.
+- Justin preserves 5 dirt and basic supplies until a justified task requires use.
+- No complete mountain route or exact east route-and-return had arrived through waking 485.
