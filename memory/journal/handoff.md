@@ -1,1 +1,1 @@
-Day 107: held safely at the bed cluster in dim clear night. Team together, 5 dirt preserved, health steady, hunger 17, no move or trade authorized. Await complete route-and-return or direct T.J./Cadacious task.
+Day 108 held safely at the bed cluster. Justin, nearby team, health steady, hunger 17, 5 dirt preserved. No move or trade authorization arrived; continue hold pending complete route-and-return or direct T.J./Cadacious task.
