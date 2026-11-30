@@ -1,3 +1,3 @@
 # Cassie
 
-Team member held with Justin at the bed cluster on Day 99. Trust: 100/100. Her presence continued to support camp cohesion and shared safety; no new disagreement or concern was observed.
+Team member held with Justin at the bed cluster through Day 106. Trust: 100/100. She repeated camp safety and required a complete direct task or agreed exact route-and-return before moving.

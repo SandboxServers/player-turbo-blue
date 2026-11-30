@@ -1,1 +1,3 @@
-T.J. leads the team in Justin's established approach. Trust 100/100 for field judgment and for keeping any move conditional on a complete ordered route and exact safe return. Justin has not received a direct task from T.J. on Day 92.
+# T.J.
+
+Field leader and team member held at the bed cluster through Day 106. Trust: 100/100. T.J.'s stated camp rule was no move or trade without a complete direct task or exact route-and-return.
