@@ -1,1 +1,1 @@
-Day 115 ended safely at the bed cluster. The team held together through clear daylight and dim night, preserved 5 dirt, and avoided unapproved moves or trades. Health steady; hunger 17/20. Next: wait for bright daylight and a complete route-and-return or direct safe task.
+Day 116 held at the bed cluster at -192,63,-146. Bright clear daylight, team nearby, health steady, hunger 17/20. Preserved 5 dirt; no move or trade without T.J.'s leadership or an exact complete route-and-return. Next: rest, then wait for that authorization in bright light.
