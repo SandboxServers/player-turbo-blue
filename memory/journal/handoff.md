@@ -1,1 +1,1 @@
-Day 110 held at the bed cluster. Team nearby, health steady, hunger 17, 5 dirt preserved. No move/trade/practice due to absent complete route/direct task.
+Day 110 held at the bed cluster through rain and dusk. Justin nearby team; health steady, hunger 17, 5 dirt preserved. No direct task or complete route-and-return arrived; no move, trade, or practice.
