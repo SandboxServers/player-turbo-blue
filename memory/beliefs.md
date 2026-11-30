@@ -2,4 +2,5 @@
 - Move and trade require T.J.'s field leadership or a direct Cadacious order with every waypoint, a named final safe block, and an exact safe return.
 - Five dirt and basic supplies remain worth preserving.
 - Day 92 passed without any complete route, exact safe return, or direct safe task; the team stayed cohesive and Justin kept camp.
-- Keeping camp through clear nights with dim light and nearby phantoms can preserve both supplies and team cohesion when no complete authorization exists.
+- Clearing weather and dim light did not remove the need for full authorization before a move.
+- Nearby phantoms make staying sheltered at the bed cluster the prudent choice in the absence of a complete return route.

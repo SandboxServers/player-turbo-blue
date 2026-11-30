@@ -1,3 +1,3 @@
 # T.J.
 
-Team leader for field movement and camp leadership. Held near the bed cluster through Day 92; no complete route or direct task arrived. Trust: 92/100.
+Held team leadership with the camp cluster through Day 92 and supported waiting for a complete route and exact return or direct T.J./Cadacious authority before any move or trade. Trust: 90/100.
