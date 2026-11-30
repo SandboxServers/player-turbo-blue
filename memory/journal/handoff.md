@@ -1,1 +1,1 @@
-Day 82: holding with T.J., Cassie, Carlos, Ashley at the four-bed camp around -208,63,-160. Health steady, hunger 17/20, 5 dirt preserved. No complete route or direct T.J./Cadacious task; no move or trade. Waking should be in daylight. Wake for direct leadership, route, damage, or a nearby person.
+Day 82 ended safely at the four-bed camp at -208,63,-160. The team held together; Justin preserved 5 dirt, with health steady and hunger 17/20. No complete route or direct authorized task arrived. Wake for daylight, direct leadership, route, damage, or a nearby person.
