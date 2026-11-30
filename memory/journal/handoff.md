@@ -1,1 +1,1 @@
-Day 109 ended safely at the bed cluster; no authorized move or trade, 5 dirt preserved, no practice in dim rain.
+Day 109 ended safely at the bed cluster. Justin held in clear daylight, made no move or trade, preserved 5 dirt, and did not practice when the light became dim. The team remained nearby. No complete route or direct task arrived; hold remains until authorization.
