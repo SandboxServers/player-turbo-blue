@@ -1,5 +1,4 @@
-- The bed cluster is a safe holding point while exact authorization or a complete route and return is absent.
-- Justin's 5 dirt remains preserved.
-- Dim night is not fit for martial arts or running practice.
-- T.J.'s field leadership or a direct Cadacious order is required before authorized movement or trade.
-- Curiosity for next: a complete safe mountain route and a daylight east-bearing route with exact return.
+- The bed cluster at roughly -191,63,-146 is a held, sheltered camp position; the wider team also remains nearby.
+- Complete authorized movement requires T.J.'s field leadership or a direct Cadacious order, plus an exact route and safe return.
+- East and mountain travel remain deferred until daylight and complete route/return authorization.
+- Dim light is unsafe for practice; cohesion is more important than isolated drills.
