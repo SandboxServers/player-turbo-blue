@@ -1,1 +1,3 @@
-T.J. is camp leader in the field. Trust: 90/100. Day 78: he held beside the four beds and made no unsafe move or trade.
+# T.J.
+
+T.J. remained a key field leader for the team at camp through Day 88. Justin held without a complete route or direct T.J./Cadacious task and did not move or trade. Trust: 92/100.
