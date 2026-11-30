@@ -1,2 +1,2 @@
 # ag_turbopink_01
-Camp mate on Day 80. Held at the beds and stated no move or trade until the team had a complete safe route or direct order. On Day 81, continued holding beside the beds and repeated the caution. Trust: 75/100.
+A cautious camp mate who held at the bed cluster through Day 83 and continued to reject movement or trade without a complete safe route or direct task. Trust: 75/100.

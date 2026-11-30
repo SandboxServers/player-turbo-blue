@@ -1,2 +1,2 @@
 # ag_turbogreen_01
-In the camp with Justin on Day 80. Calm and consistent, held at the beds, and requested a complete ordered route, final safe block, return plan, or direct safe task before moving. On Day 81, remained in the bed cluster; no direct task arrived. Trust: 80/100.
+A steady camp mate who held at the beds through Day 83, including rain and changing light, and reiterated the complete-route-or-direct-task rule. Trust: 80/100.
