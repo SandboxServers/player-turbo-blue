@@ -1,1 +1,1 @@
-Held the bed cluster at -208,63,-160/-159 through Night 94. Team nearby, health steady, hunger 17, clear weather, dim light. No complete route-and-return or direct T.J./Cadacious task arrived; no move or trade, preserved 5 dirt.
+Day 95: held the bed cluster through bright day; night is dim and clear. Team nearby, health steady, hunger 17, 5 dirt preserved. No complete route, exact return, or direct T.J./Cadacious task arrived; no movement or trade.
