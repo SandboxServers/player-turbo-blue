@@ -1,2 +1,2 @@
 # ag_turbopink_01
-A cautious camp mate who held at the bed cluster through Days 83-106 and continued to require a complete safe route or direct task before moving or trading. Trust: 75/100. Day 106: remained at camp and voiced goodnight; no move or trade occurred.
+Trust: 100/100. Held safely at the bed cluster and repeated the no-move/no-trade rule through Day 112.

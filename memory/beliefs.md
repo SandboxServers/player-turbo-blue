@@ -6,3 +6,4 @@
 - Bright daylight is useful for running practice, but never at the cost of team cohesion.
 - On waking 497, Day 111 night was clear and dim, but no immediate camp danger appeared.
 - Holding caused no material loss: Justin retained 5 dirt and remained with the team.
+- On Day 112 the team rested through a quiet night with no complete authorization or immediate danger.

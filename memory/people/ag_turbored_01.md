@@ -1,2 +1,2 @@
 # ag_turbored_01
-A cautious camp mate who held with Justin through Days 83-106 and repeated the complete-route-or-direct-task rule. Trust: 75/100. Day 106: remained at camp and voiced goodnight; no move or trade occurred.
+Trust: 100/100. Held with the team at the bed cluster and respected the no-move/no-trade hold.

@@ -1,2 +1,2 @@
 # ag_turbogreen_01
-A steady camp mate who held at the beds through Days 83-106 and repeated the complete-route-or-direct-task rule. Trust: 80/100. Day 106: remained at camp and voiced goodnight; no move or trade occurred.
+Trust: 100/100. Held at the four-bed camp and repeated the no-move/no-trade hold during Day 112.
