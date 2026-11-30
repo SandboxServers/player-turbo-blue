@@ -2,4 +2,5 @@
 - Complete authorized movement requires T.J.'s field leadership or a direct Cadacious order, plus an exact route and safe return.
 - East and mountain travel remain deferred until daylight and complete route/return authorization.
 - Dim light is unsafe for practice; cohesion is more important than isolated drills.
-- Learned on Day 110: safety came from staying put when no complete route or direct task existed. Curiosity: whether the team will receive an explicit task or daylight route next day. This lesson can be shared with T.J. and the team.
+- Rain did not change the held position, while dusk and day transition were safe while the team remained together.
+- Learned on Day 110: holding at camp preserved safety and supplies when no complete route or direct task existed. Curiosity: whether the team will receive an explicit task or complete route next day. This can be shared with T.J. and the team.
