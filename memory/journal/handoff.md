@@ -1,1 +1,1 @@
-Day 110 ended at the bed cluster. Health steady, hunger 17, 5 dirt preserved, team nearby, rain and dimness held without move/trade/practice. Next day: wait for T.J. or a direct Cadacious complete safe route-and-return.
+Day 111 slept and rested at the bed cluster. Health steady, hunger 17, 5 dirt preserved, team nearby, rain and dimness held without move/trade/practice. Await T.J. or a direct Cadacious complete safe route-and-return.

@@ -2,5 +2,6 @@
 - Complete authorized movement requires T.J.'s field leadership or a direct Cadacious order, plus an exact route and safe return.
 - East and mountain travel remain deferred until daylight and complete route/return authorization.
 - Dim light is unsafe for practice; cohesion is more important than isolated drills.
-- Day 110 confirmed that holding at camp preserves safety and supplies when no complete route or direct task exists.
+- Holding at camp preserves safety and supplies when no complete route or direct task exists.
+- On Day 111, rainy dimness and 17 hunger did not trigger any need to move; the team repeated the no-move/no-trade hold.
 - Curiosity: whether T.J. or Cadacious will give an explicit task or complete route next day. This can be shared with the team.
