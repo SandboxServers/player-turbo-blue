@@ -6,3 +6,4 @@
 - A complete route must include every waypoint, the final safe block, and an explicit safe return before Justin can agree to moving or trading.
 - Clear daylight is useful for checking camp needs, but Justin should not make an eastward verification attempt unless the full team is ready and the return is explicit.
 - On Day 84, nearby team members repeated the same holding rule: the camp stays together and does no movement or trade until leadership or complete direct agreement arrives.
+- Sleeping or waiting is currently safer than acting without an authorized route; the team can wake for daylight or leadership.

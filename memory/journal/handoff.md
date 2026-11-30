@@ -1,1 +1,1 @@
-Day 84: Justin held with the team beside the bed cluster at -208,63,-159/-160 through bright day and dim night. Health steady, hunger 17/20, 5 dirt preserved. No complete route, safe return, or direct T.J./Cadacious task arrived; no movement or trade occurred. Wake for daylight or leadership.
+Day 84 held safely at the team bed cluster at -208,63,-159/-160. Health steady, hunger 17/20, 5 dirt preserved. No complete route, final safe block, safe return, or direct T.J./Cadacious task arrived; no move or trade occurred.
