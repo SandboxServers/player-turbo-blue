@@ -1,6 +1,6 @@
 # Beliefs
 
-- The bed cluster is a safer hold because the full team is together there.
-- Movement and trade require T.J. field leadership or a direct Cadacious order, plus a complete route, named final safe block, and exact safe return.
-- Day 89 confirmed that the team can remain cohesive without unapproved movement or trade.
-- Justin wants his next useful discovery to be an explicit, complete, safe team task or route that can be shared plainly.
+- Day 89 remained clear, but the night was dim enough that Justin stayed camped rather than practicing or exploring.
+- The team was close at the bed cluster, and no complete route or direct authorized task arrived.
+- Staying put and preserving 5 dirt was safer than moving or trading on incomplete information.
+- Next curiosity: whether daylight will bring a complete safe east or mountain route, useful news, or a direct T.J./Cadacious task.

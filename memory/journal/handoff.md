@@ -1,1 +1,1 @@
-Day 89 ended with Justin and the team held beside the bed cluster. Preserve 5 dirt, keep cohesion, make no move or trade without T.J. field leadership or a direct Cadacious order with a complete route and exact safe return.
+Day 89 ended held at the bed cluster. Preserve 5 dirt, keep cohesion, make no move or trade without T.J. field leadership or a direct Cadacious order with a complete route and exact safe return.
