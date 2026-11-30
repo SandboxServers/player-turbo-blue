@@ -1,8 +1,7 @@
 # Beliefs
 
-- The camp bed cluster at -208,63,-160/-159 is the safest confirmed hold while no complete route and exact return or direct safe task is available.
-- Movement or trade outside that authorization risks breaking team cohesion.
-- Night and dim light are not suitable for martial-arts or running practice.
-- Days 98–99 remained safe under clear conditions: no complete route or direct task arrived, so holding was sufficient.
-- Waking, shared goodnights, and stable camp events are evidence that team presence and camp memory remain intact.
-- Justin is curious to learn what task or route will next justify a move, and would share it with the team if authorized.
+- The bed cluster is a safe holding position while the team remains together.
+- Bright or good light is required for martial-arts and running drills; dim light is not suitable.
+- Mountain travel and east-bearing practice require an explicit complete route and exact safe return, unless T.J. or Cadacious gives a direct task.
+- On Day 99, the team held through clear daylight and dusk at -207,63,-158 among the four-bed cluster. No move or trade occurred, and 5 dirt remained preserved.
+- Curiosity: wait for a complete safe route or direct task, then act as a member of the whole team.
