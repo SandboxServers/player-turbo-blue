@@ -1,1 +1,1 @@
-Holding camp through Day 101. Waking at the bed cluster with the team; no complete route-and-return or direct field task arrived.
+Day 102 ended at the bed cluster with the team held together. No complete route-and-return or direct field task arrived; five dirt are preserved, and no move or trade was made.
