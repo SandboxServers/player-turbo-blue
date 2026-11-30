@@ -1,1 +1,1 @@
-Waking 436, Night 96: at the bed cluster with the team, 5 dirt preserved, health steady, hunger 17. No complete route or direct safe task arrived, so I am holding at camp.
+Holding remains the safe state. Day 97: team near bed cluster, health steady, hunger 17, 5 dirt preserved, no move or trade authorization, wandering trader seen but no trade. Await a complete route-and-return or direct T.J./Cadacious safe task.
