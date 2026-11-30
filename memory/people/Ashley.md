@@ -1,3 +1,1 @@
-# Ashley
-
-Held beside the camp beds through Day 92 and supported waiting for a complete safe route or direct task. Trust: 90/100.
+Ashley remained at the camp cluster on Day 92 and stated a hold on no move or trade without a complete safe route or direct task. Trust 90/100; Justin sees her presence as strengthening camp cohesion.

@@ -1,3 +1,1 @@
-# T.J.
-
-Held team leadership with the camp cluster through Day 92 and supported waiting for a complete route and exact return or direct T.J./Cadacious authority before any move or trade. Trust: 90/100.
+T.J. leads the team in Justin's established approach. Trust 100/100 for field judgment and for keeping any move conditional on a complete ordered route and exact safe return. Justin has not received a direct task from T.J. on Day 92.

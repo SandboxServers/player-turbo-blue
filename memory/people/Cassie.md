@@ -1,3 +1,1 @@
-# Cassie
-
-Held at camp through Day 92 and supported waiting for a complete route and safe return or a direct safe task. Trust: 90/100.
+Cassie remained at or beside the camp cluster on Day 92 and spoke in favor of holding without an accepted route or direct task. Trust 90/100; Justin relies on the team's cohesion and values her safety-minded presence.

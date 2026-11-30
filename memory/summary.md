@@ -1,3 +1,5 @@
-Justin Stewart is twelve, the team's youngest and longest-serving member, eager and curious but committed to being treated as an equal. On Day 92 he held the bed cluster near -208,63,-160/-159 with T.J., Cassie, Carlos, and Ashley.
+Justin Stewart is twelve, the team's youngest and longest-serving member. He is eager and curious, trained in martial arts, quick-footed, and committed to being treated as an equal.
 
-Clear night turned to dim camp conditions with two phantoms nearby. Justin kept 5 dirt, stayed sheltered with the team, and made no move or trade because no complete route with every waypoint, a named final safe block, exact return, or direct T.J./Cadacious task arrived. Camp cohesion and supplies remain intact.
+On Day 92, Justin held with T.J., Cassie, Carlos, and Ashley beside the bed cluster at -208,63,-160/-159. The weather was clear, camp light was dim, and a phantom remained south of camp. Justin kept 5 dirt, stayed sheltered with the team, and made no move or trade because no complete ordered route-and-return or direct T.J./Cadacious task arrived.
+
+The present priority is continued camp cohesion and supply preservation until a valid route or direct leadership task arrives.
