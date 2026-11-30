@@ -1,3 +1,5 @@
-- The bed-cluster camp at -208,63,-160/-159 remained held through dim dusk and night on Day 100.
-- Team members stayed together and confirmed independently that no complete safe route-and-return or direct safe task had authorized movement or trade.
+- The bed-cluster camp at -208,63,-160/-159 remained held through dim dusk and night on Days 100-101.
+- Team members stayed together and confirmed independently that no complete safe route-and-return or direct safe task authorized movement or trade.
+- Clear weather did not make travel or practice authorized in dim light; cohesion and complete route rules remain decisive.
 - Maintaining five dirt is a reliable basic-supply constraint; no reason to spend it appeared.
+- Justin is learning that repeated safe waiting can preserve the team when no leadership or direct order arrives.
