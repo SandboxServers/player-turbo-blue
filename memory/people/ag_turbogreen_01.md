@@ -1,2 +1,2 @@
 # ag_turbogreen_01
-In the camp with Justin. Impressions: calm and consistently holding at the beds. Trust: 80/100. Reasserted the camp stance and no-movement/no-trade rule.
+In the camp with Justin on Day 80. Calm and consistent, held at the beds, and requested a complete ordered route, final safe block, return plan, or direct safe task before moving. Trust: 80/100.

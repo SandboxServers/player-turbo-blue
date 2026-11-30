@@ -1,2 +1,2 @@
 # ag_turboyelo_01
-In the camp with Justin. Impressions: cautious and willing to move only after direct agreement on each step. Trust: 80/100. Requested a complete ordered dry grass/dirt route and final safe block.
+In the camp with Justin on Day 80. Repeated cautious no-movement/no-trade stance through rain and asked for an explicit route and return plan. Trust: 80/100.

@@ -1,1 +1,2 @@
-Turbored led no unsafe move on Day 78. They confirmed the team was holding at the four-bed camp, stated no complete route or final safe block had arrived, and chose to remain and not trade. Trust: 70. Their caution matched Justin's camp-safety goal.
+# ag_turbored_01
+Day 80 camp mate. Repeated the no-movement/no-trade stance through rain and dim light and asked Cadacious, Justin, or T.J. for a final safe block and full return plan before moving. Trust: 70/100.
