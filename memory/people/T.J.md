@@ -1,1 +1,1 @@
-Trust: 100/100. Held camp and did not act on a route alone.
+Trust: 100/100. Field leader of the camp hold. Justin continues to await T.J.'s complete ordered route and exact safe return before moving or trading.
