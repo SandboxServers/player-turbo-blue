@@ -1,1 +1,1 @@
-Day 84 held safely at the team bed cluster at -208,63,-159/-160. Health steady, hunger 17/20, 5 dirt preserved. No complete route, final safe block, safe return, or direct T.J./Cadacious task arrived; no move or trade occurred.
+Day 85 ended safely at the team camp at -208,63,-160. Justin is holding with the team, has 5 dirt, health steady, hunger 17/20, and no complete route or direct T.J./Cadacious task arrived. No move or trade occurred.
