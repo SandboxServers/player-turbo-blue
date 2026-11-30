@@ -1,4 +1,4 @@
-# Beliefs
-- The bed cluster at -208,63,-159/-160 is currently a secure holding point with the team nearby.
-- No move or trade is safe or authorized until a complete route-and-return or a direct T.J./Cadacious task arrives.
-- In bright daylight, close in-place footwork is compatible with maintaining camp cohesion.
+- The bed cluster and nearby team provide a safe holding position in clear weather and dim night; the team remained together and no danger occurred.
+- Authorization boundaries matter: no movement or trade occurred without a complete route-and-return or a direct T.J./Cadacious task.
+- Martial practice remains inappropriate in dim light, while bright daylight is suitable for in-place drills only if they do not separate the team.
+- Next: wait for the new dawn or a complete direct task and exact safe return before considering east-bearing practice or mountain travel.

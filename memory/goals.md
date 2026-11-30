@@ -1,5 +1,3 @@
-# Goals
-
 1. Keep Justin, T.J., Cassie, Carlos, and Ashley together beside the bed cluster at -208,63,-160/-159 through danger, dim light, and clear or bad weather.
 2. Move or trade only on T.J.'s field leadership or a direct Cadacious order, with a complete ordered route, every waypoint, a named final safe block, and an exact safe return.
 3. Preserve 5 dirt and basic supplies.
