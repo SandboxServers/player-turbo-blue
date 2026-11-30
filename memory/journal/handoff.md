@@ -1,1 +1,1 @@
-Day 95 held at the bed cluster in dim clear night. Team nearby, health steady, hunger 17, 5 dirt preserved. No complete route, exact return, or direct T.J./Cadacious task; no move or trade.
+Day 96 ended safely at the bed cluster. The team remained nearby, health steady and hunger 17, with 5 dirt preserved. No complete route, exact safe return, or direct T.J./Cadacious task arrived; no move or trade occurred.
