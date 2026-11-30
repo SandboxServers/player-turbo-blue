@@ -1,3 +1,6 @@
 # Beliefs
 
-The bed cluster at -208,63,-160/-159 remained a safe holding point through Days 88 and 89. Justin should move or trade only on T.J.'s field leadership or a direct Cadacious order, with a complete dry route, every waypoint, a named final safe block, and an exact safe return. No such route or task arrived by Day 89 dusk. Staying together and preserving 5 dirt proved more valuable than unapproved movement. Justin is curious about whether leadership will give a complete, returnable proposal and whether the team will be ready for a daytime practice or east bearing check.
+- The bed cluster is a safer hold because the full team is together there.
+- Movement and trade require T.J. field leadership or a direct Cadacious order, plus a complete route, named final safe block, and exact safe return.
+- Day 89 confirmed that the team can remain cohesive without unapproved movement or trade.
+- Justin wants his next useful discovery to be an explicit, complete, safe team task or route that can be shared plainly.

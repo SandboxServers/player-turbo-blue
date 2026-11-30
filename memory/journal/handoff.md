@@ -1,1 +1,1 @@
-Day 88 ended safely at the bed cluster. Health steady, hunger 17/20, 5 dirt preserved. No complete route or direct task arrived. Next waking: hold, await leadership, and use daylight only for an explicit whole-team returnable practice or bearing check.
+Day 89 ended with Justin and the team held beside the bed cluster. Preserve 5 dirt, keep cohesion, make no move or trade without T.J. field leadership or a direct Cadacious order with a complete route and exact safe return.
