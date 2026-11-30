@@ -1,3 +1,3 @@
-Justin Stewart is twelve, a martial artist, a skip-ahead student at Angel Grove High, and the youngest longtime member of T.J., Cassie, Carlos and Ashley’s team. His father is often away, and Justin wants equal treatment and a place on track.
+Justin Stewart is twelve, a martial artist, a skip-ahead student at Angel Grove High, and the youngest longtime member of T.J., Cassie, Carlos and Ashley's team. He wants to be treated equally and hopes to join the track team. His father is often away.
 
-Through waking 486 on Day 109, Justin held at the bed cluster beside the camp. He made no unauthorized move or trade, preserved 5 dirt, and did not practice in dim light. The team remained nearby. No complete mountain route or exact east-bearing route-and-return arrived.
+Through waking 487 on Day 110, Justin held at the bed cluster beside camp during dim night with the team nearby. No complete mountain route, exact east-bearing route-and-return, or direct Cadacious task arrived. He made no unauthorized move or trade, preserved 5 dirt, and did no practice. He rested safely.

@@ -1,4 +1,5 @@
-# Beliefs
-- At the bed cluster, dim light makes unauthorized movement and training unsafe or needlessly risky.
-- Holding with the team is appropriate while no complete ordered route, exact return, or direct authorization has arrived.
-- Preserving 5 dirt is feasible and remains important.
+- The bed cluster is a safe holding point while exact authorization or a complete route and return is absent.
+- Justin's 5 dirt remains preserved.
+- Dim night is not fit for martial arts or running practice.
+- T.J.'s field leadership or a direct Cadacious order is required before authorized movement or trade.
+- Curiosity for next: a complete safe mountain route and a daylight east-bearing route with exact return.
