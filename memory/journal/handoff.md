@@ -1,1 +1,1 @@
-Holding remains the safe state after Day 98. The team is at the bed cluster; health steady, hunger 17, 5 dirt preserved. No complete route-and-return or direct T.J./Cadacious task arrived. Await authorization without moving or trading.
+Held at bed cluster on Day 99. Team together, bright through daylight and now dusk/dim. Health 10.6/20, hunger 17/20; 5 dirt preserved. No complete route-and-return or direct T.J./Cadacious task, no move or trade.
