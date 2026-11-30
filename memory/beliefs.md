@@ -1,9 +1,5 @@
 # Beliefs
 
-- The bed cluster at roughly (-191,63,-146) remained safe through Day 114.
-- Dim night is a reason to hold rather than move or trade.
-- A complete direct task or an exact team-agreed route and safe return is required before travel or exchange.
-- Preserving 5 dirt is valuable and should continue.
-- The team was together and repeated the no-move/no-trade hold through Day 114; no new authorization arrived.
-- Bright daylight alone does not authorize movement; team leadership or a direct, complete safe task is still needed.
-- On Day 114, rain and dimness did not force separation; the camp and team remained cohesive.
+At the bed cluster near (-192,63,-146), rain and dimness make night camp-holding the safer immediate choice. Team cohesion and exact authorization matter more than speculative movement or trading. Preserved supplies now include 5 dirt.
+
+Curiosity: whether the rain clears and bright daylight returns tomorrow, and whether T.J. or Cadacious will issue a complete route-and-return.
