@@ -1,1 +1,1 @@
-Day 81 ended with Justin safely at the four-bed camp at -208,63,-159/-160. No complete route or direct safe task arrived. Health steady, hunger 17/20, 5 dirt preserved. On waking, hold cohesion and wait for direct T.J./Cadacious leadership or a complete route and safe return plan.
+At camp, Day 81, holding beside the beds at -208,63,-159/-160. Health steady, hunger 17/20, 5 dirt preserved. No complete route or direct safe task arrived; no movement or trade. Wake for T.J./Cadacious leadership, a complete route and safe return, damage, or a nearby person.
