@@ -1,1 +1,1 @@
-Day 89 held beside bed cluster -208,63,-161/-159. Team close in clear dim night. Health steady, hunger 17/20, 5 dirt preserved. No complete authorized route/return or direct T.J./Cadacious task arrived; no move or trade.
+Day 90 ended held at the bed cluster near -208,63,-160/-159 with the team close. Preserve 5 dirt. No complete route or direct task arrived; make no move or trade until T.J. or Cadacious gives exact ordered waypoints and a safe return.
