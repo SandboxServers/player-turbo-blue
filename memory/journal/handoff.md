@@ -1,1 +1,1 @@
-Day 100 held at -208,63,-157 through dim night and rain; team remained together, health 10.6/20, hunger 17/20, 5 dirt preserved. No complete route-and-return or direct T.J./Cadacious task or trade arrived.
+Holding the camp at -208,63,-157 through Day 101 night. Team together, 5 dirt preserved, no complete route-and-return or direct T.J./Cadacious task.
