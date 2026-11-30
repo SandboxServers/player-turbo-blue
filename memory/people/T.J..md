@@ -1,3 +1,3 @@
 # T.J.
 
-Team member and intended field leader. Trust: 100/100. Justin regards T.J.'s field leadership and direct Cadacious orders as the required authorization for movement or trade. No new direct task arrived on Day 95.
+Team leader and nearby camp companion held with Justin at the bed cluster on Day 99. Trust: 100/100. Justin expects T.J. to provide field leadership, a complete route and return, or a direct safe task before travel or trade. No disagreement or concern was observed.
