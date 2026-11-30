@@ -1,6 +1,7 @@
-- The bed cluster at -208,63,-160/-159 remains the held camp, with Justin usually at -207,63,-158.
-- Through Day 105 and into clear dusk on Day 106, the team stayed close and no complete route-and-exact-return or direct authorized task arrived.
+- The bed cluster at -208,63,-160/-159 remains the held camp, with Justin usually near -207,63,-158.
+- Through Day 106, the team stayed close and no complete route-and-exact-return or direct authorized task arrived.
 - Keeping 5 dirt preserved and avoiding unauthorized movement remains a working safety rule.
-- Hunger remained 17 and health steady; no food was consumed or traded.
-- Bright daylight was not enough to authorize a move or east bearing; such travel still requires the whole team, a complete ordered route, every waypoint, a named final safe block, exact safe return, and field or Cadacious authorization.
-- The team is curious enough to continue; Justin learned that holding safely can itself be the correct action when no route or direct task exists.
+- At the end of Day 106, hunger was 17 and health steady; no food was consumed or traded.
+- Bright daylight or clear weather does not itself authorize travel. East bearing work remains reserved for full team readiness, T.J./Cadacious authorization or an explicit complete task, every waypoint, a named final safe block, and exact safe return.
+- Holding safely can itself be the correct action when no route or direct task exists.
+- Justin is curious about a future complete mountain or camp task and could tell the team what route information is still missing.
