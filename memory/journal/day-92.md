@@ -1,0 +1,1 @@
+Day 92 began bright and clear beside the bed cluster. Justin kept the five-dirt reserve, stayed with T.J., Cassie, Carlos, and Ashley, and made no move or trade because no complete ordered route-and-safe-return or direct T.J./Cadacious task arrived. At night, he remained held at camp and slept in the bed cluster. No new route or task changed the camp hold.

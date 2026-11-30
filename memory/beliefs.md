@@ -1,3 +1,4 @@
-- Camp at -208,63,-160/-159 with T.J., Cassie, Carlos, and Ashley is safe to hold while rain and dim light persist.
+- Camp at -208,63,-160/-159 with T.J., Cassie, Carlos, and Ashley is safe to hold while danger or bad weather persist.
 - Move and trade require T.J.'s field leadership or a direct Cadacious order with every waypoint, a named final safe block, and an exact safe return.
 - Five dirt and basic supplies remain worth preserving.
+- Day 92 passed without any complete route, exact safe return, or direct safe task; the team stayed cohesive and Justin kept camp.
