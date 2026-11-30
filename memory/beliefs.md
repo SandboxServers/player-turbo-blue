@@ -1,6 +1,5 @@
 # Beliefs
 
-- The team bed cluster at -208,63,-159/-160 is a stable holding position.
-- The team has agreed not to move or trade without a complete ordered route, every waypoint, a named final safe block, a safe return, and direct agreement from everyone required, or an equally direct safe task from T.J. or Cadacious.
-- Clear weather can change to dim night; no move is justified when the authorization and route are incomplete.
-- Day 85 confirmed that camp cohesion held through the night and that repeated team speeches did not replace a complete direct authorization.
+- At the bed cluster near -208,63,-159/-160, moving or trading is unsafe unless T.J. gives field leadership or Cadacious gives a direct order backed by a complete ordered dry route, every waypoint, a named final safe block, and a safe return.
+- On Day 85 the team remained together in dim, clear weather. Justin had 5 dirt, health steady, and hunger 17/20 at -208,63,-161.
+- Camp cohesion and preserving basic supplies matter more than unapproved exploration or trade.
