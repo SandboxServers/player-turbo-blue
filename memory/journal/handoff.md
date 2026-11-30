@@ -1,1 +1,1 @@
-Waking 386 ended at the bed cluster near -208,63,-160. Health steady, hunger 17/20, 5 dirt preserved. Team remained nearby; no complete route, safe return, trade, or direct T.J./Cadacious task arrived.
+Waking 388 ended at -208,63,-160 with the team and 5 dirt preserved. Day 86 held safely. No complete route/return or direct T.J./Cadacious task arrived; make no move or trade until one does.

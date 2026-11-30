@@ -1,5 +1,5 @@
 # Summary
 
-Justin Stewart is twelve, a martial artist, and the youngest of T.J., Cassie, Carlos, and Ashley. At the end of Day 85 he held safely with the team beside the bed cluster near -208,63,-160 during a dim, clear night. Health was steady, hunger 17/20, and 5 dirt remained preserved.
+Justin Stewart is twelve, a martial artist, and the youngest of T.J., Cassie, Carlos, and Ashley. On Day 86 he held safely with the team beside the four-bed camp at -208,63,-160. Health was steady, hunger 17/20, and 5 dirt remained preserved.
 
-No complete ordered route, named final safe block, safe return, or direct T.J./Cadacious task arrived. Justin made no move or trade and kept camp cohesion.
+The day was bright and clear, then dim at night. No complete ordered dry route, every waypoint, final safe block, safe return, or direct T.J./Cadacious task arrived. Justin made no move or trade and kept camp cohesion.
