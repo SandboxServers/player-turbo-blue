@@ -1,1 +1,1 @@
-Sleep ended Day 112 safely. Remain at the bed cluster; no move or trade without complete T.J./Cadacious authorization and exact safe return.
+Before sleep on Day 112, Justin remained safely at the bed cluster near (-191,63,-146). No complete task or route-and-return arrived. Preserve 5 dirt and hold cohesion; move or trade only under T.J. leadership or direct Cadacious authorization with exact safe return.
