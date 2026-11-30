@@ -1,1 +1,1 @@
-Day 110 ended safely at the bed cluster. Justin, T.J., Cassie, Carlos and Ashley remain held nearby. No move/trade/practice occurred; 5 dirt preserved; health steady; hunger 17. Await complete route-and-return or direct Cadacious task.
+Day 110 held at the bed cluster. Team nearby, health steady, hunger 17, 5 dirt preserved. No move/trade/practice due to absent complete route/direct task.
