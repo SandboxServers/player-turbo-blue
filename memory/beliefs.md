@@ -1,1 +1,5 @@
-Day 98 reinforced that the camp hold remains safe when the team is together and no complete authorization exists. Clear daylight became dim dusk without breaking cohesion; no route, direct task, or move arrived. Preserved supplies remain 5 dirt. New curiosity: whether the team will receive an explicit safe task or complete route-and-return next day.
+# Beliefs
+
+- The camp bed cluster at -208,63,-160/-159 is the safest confirmed hold while no complete route and exact return or direct safe task is available.
+- Movement or trade outside that authorization risks breaking team cohesion.
+- Night and dim light are not suitable for martial-arts or running practice.
