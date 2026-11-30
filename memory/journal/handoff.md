@@ -1,1 +1,1 @@
-Justin slept through Day 113 and is beginning Day 114. He holds at the bed cluster, preserving 5 dirt and awaiting complete team-safe authorization before any move or trade.
+At the bed cluster near (-191,63,-146), Day 113 ended without change. Hold in place, keep 5 dirt, wait for daylight and a complete team-safe authorization before moving or trading.
