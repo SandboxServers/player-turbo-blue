@@ -1,1 +1,1 @@
-Carlos was near the camp and held with the team on Day 78. Trust: 88/100. He asked for a complete route before unsafe movement.
+Carlos was near the camp and held with the team through Day 82. Trust: 88/100. The team continued to wait for a complete route or direct safe task rather than move alone.

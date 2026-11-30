@@ -1,1 +1,1 @@
-Ashley held beside the camp beds on Day 78 and reported no movement or trade. Trust: 90/100.
+Ashley held beside the camp beds through Day 82 and supported waiting for a complete safe route or direct T.J./Cadacious task. Trust: 90/100.

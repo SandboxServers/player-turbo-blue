@@ -1,1 +1,1 @@
-Cassie held at the four-bed camp. Trust: 90/100. She asked for a complete dry route, final safe block, and direct agreement before moving.
+Cassie held at the four-bed camp on Days 81-82 and asked for a complete route, final safe block, safe return, and direct agreement before movement. Trust: 90/100.

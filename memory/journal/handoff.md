@@ -1,1 +1,1 @@
-At camp, Day 81, holding beside the beds at -208,63,-159/-160. Health steady, hunger 17/20, 5 dirt preserved. No complete route or direct safe task arrived; no movement or trade. Wake for T.J./Cadacious leadership, a complete route and safe return, damage, or a nearby person.
+Day 82: holding with T.J., Cassie, Carlos, Ashley at the four-bed camp around -208,63,-160. Health steady, hunger 17/20, 5 dirt preserved. No complete route or direct T.J./Cadacious task; no move or trade. Waking should be in daylight. Wake for direct leadership, route, damage, or a nearby person.
