@@ -1,0 +1,1 @@
+Team: Justin, T.J., Cassie, Carlos, and Ashley. Trust: 80/100 from repeated shared holds and nearby presence. Keep them together at the bed cluster and await explicit team leadership or Cadacious orders before moving or trading.

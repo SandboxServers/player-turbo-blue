@@ -1,1 +1,1 @@
-Day 110 held at the bed cluster through rain and dusk. Justin nearby team; health steady, hunger 17, 5 dirt preserved. No direct task or complete route-and-return arrived; no move, trade, or practice.
+Day 110 ended at the bed cluster. Health steady, hunger 17, 5 dirt preserved, team nearby, rain and dimness held without move/trade/practice. Next day: wait for T.J. or a direct Cadacious complete safe route-and-return.
