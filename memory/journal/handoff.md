@@ -1,1 +1,1 @@
-Day 82 ended safely at the four-bed camp at -208,63,-160. The team held together; Justin preserved 5 dirt, with health steady and hunger 17/20. No complete route or direct authorized task arrived. Wake for daylight, direct leadership, route, damage, or a nearby person.
+Day 83 ended at dusk in rain, holding beside the bed cluster at -208,63,-160. Team remained together; no complete route, final safe block, safe return plan, or direct T.J./Cadacious task arrived. Justin preserved 5 dirt; health steady, hunger 17/20.
