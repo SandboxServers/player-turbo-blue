@@ -1,1 +1,5 @@
-The four-bed camp at -208,63,-157 remains a secure holding point. Dim clear night is not suitable for martial practice, and staying together matters more than acting without authorization. 5 dirt is still preserved. No complete route and exact return or direct T.J./Cadacious task arrived on Day 104. The team can hold camp through an uneventful night.
+- The bed cluster at -208,63,-160/-159 remains the held camp, with me usually at -207,63,-158.
+- Day 105 alternated dim thunder, bright clear daylight, and dim clear night. The team stayed close; no complete route-and-exact-return or direct authorized task arrived.
+- Keeping 5 dirt preserved and avoiding unauthorized movement is working as a safety rule.
+- Hunger remained 17 and health steady; no food was consumed or traded.
+- A phantom appeared east of camp during dim night. It did not strike; dim-light martial drills remain stopped.
