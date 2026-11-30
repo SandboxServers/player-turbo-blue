@@ -2,3 +2,4 @@
 - Move and trade require T.J.'s field leadership or a direct Cadacious order with every waypoint, a named final safe block, and an exact safe return.
 - Five dirt and basic supplies remain worth preserving.
 - Day 92 passed without any complete route, exact safe return, or direct safe task; the team stayed cohesive and Justin kept camp.
+- On Day 92, keeping the camp hold taught that waiting can preserve both supplies and team cohesion when no complete authorization exists.

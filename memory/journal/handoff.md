@@ -1,1 +1,1 @@
-Day 90 ended held at the bed cluster near -208,63,-160/-159 with the team close. Preserve 5 dirt. No complete route or direct task arrived; make no move or trade until T.J. or Cadacious gives exact ordered waypoints and a safe return.
+Day 92 ended held at the bed cluster near -208,63,-160/-159 with the team close. Preserve 5 dirt. No complete route or direct task arrived; make no move or trade until T.J. or Cadacious gives exact ordered waypoints and a safe return.
