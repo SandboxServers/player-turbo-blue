@@ -1,2 +1,1 @@
-# T.J.
-Trust: 100/100. Field leader whose authorization is required for movement or trade under Justin's current team rules.
+T.J.: field leader. Trust 100: Justin will move or trade only under T.J.'s complete, team-agreed field leadership with exact route and return.

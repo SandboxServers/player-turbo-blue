@@ -1,3 +1,1 @@
-# Cadacious
-
-Trust: 100/100. Authority for a direct task. Justin continues to await a complete direct task or a fully specified route-and-return.
+Cadacious: direct-authority figure. Trust 100: Justin's hold permits a move or trade only for a direct order with complete route and exact safe return.
