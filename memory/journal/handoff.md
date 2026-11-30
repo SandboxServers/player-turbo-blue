@@ -1,1 +1,1 @@
-Waking 435, Night 96. Held at the bed cluster beside the team, with 5 dirt preserved. Health steady, hunger 17. No complete route or direct safe task arrived; no movement or trade.
+Waking 436, Night 96: at the bed cluster with the team, 5 dirt preserved, health steady, hunger 17. No complete route or direct safe task arrived, so I am holding at camp.
