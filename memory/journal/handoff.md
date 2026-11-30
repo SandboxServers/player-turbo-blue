@@ -1,1 +1,1 @@
-Day 83 ended at the bed cluster. Team held together through rain and dim night with no authorized route or direct safe task. Preserve 5 dirt; remain at camp until a complete route or T.J./Cadacious task arrives.
+At Day 83 end: Justin held with the team at -208,63,-159/-160 through rain and dim night, preserved 5 dirt, and made no move or trade. No complete route or direct safe task arrived. Wake at camp for daylight or leadership.
