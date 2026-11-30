@@ -1,1 +1,1 @@
-Day 111 slept and rested at the bed cluster. Health steady, hunger 17, 5 dirt preserved, team nearby, rain and dimness held without move/trade/practice. Await T.J. or a direct Cadacious complete safe route-and-return.
+Day 111: held safely at the bed cluster through rain and dim night. Health steady, hunger 17, 5 dirt preserved, team nearby. No move or trade; awaiting complete leadership or Cadacious route-and-return.

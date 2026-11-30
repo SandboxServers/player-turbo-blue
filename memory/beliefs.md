@@ -1,7 +1,1 @@
-- The bed cluster at roughly -191,63,-146 is a held, sheltered camp position; the wider team remains nearby.
-- Complete authorized movement requires T.J.'s field leadership or a direct Cadacious order, plus an exact route and safe return.
-- East and mountain travel remain deferred until daylight and complete route/return authorization.
-- Dim light is unsafe for practice; cohesion is more important than isolated drills.
-- Holding at camp preserves safety and supplies when no complete route or direct task exists.
-- On Day 111, rainy dimness and 17 hunger did not trigger any need to move; the team repeated the no-move/no-trade hold.
-- Curiosity: whether T.J. or Cadacious will give an explicit task or complete route next day. This can be shared with the team.
+The bed cluster is safest while rain and dimness continue and no complete authorized route-and-return exists. Teammates can report contradictory hunger readings, but nearby team presence and no-move/no-trade discipline kept Day 111 stable. Health and hunger remain worth monitoring, and dim practice is unsuitable.
