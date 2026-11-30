@@ -1,1 +1,1 @@
-Held Day 92 at -208,63,-160/-159 with the team. Clear weather, dim light, phantom south; no move or trade without complete route-and-return or direct T.J./Cadacious task. Preserved 5 dirt.
+Held the bed cluster at -208,63,-160/-159 through Night 94. Team nearby, health steady, hunger 17, clear weather, dim light. No complete route-and-return or direct T.J./Cadacious task arrived; no move or trade, preserved 5 dirt.
