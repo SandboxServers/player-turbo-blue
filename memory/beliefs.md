@@ -1,6 +1,4 @@
 # Beliefs
 
-- The team can remain safe together beside the bed cluster at -208,63,-159/-160 during rain and dim or night conditions.
-- A move or trade is valid only with T.J.'s field leadership or Cadacious's direct order, plus a complete dry ordered route, named waypoint or block-by-block route, final safe block, and safe return plan.
-- As of the end of Day 83, no complete mountain route or east-bearing task had arrived.
-- Justin had 5 dirt and basic camp access preserved at the end of Day 83.
+- At the four-bed camp, no movement or trade is authorized without T.J.'s field leadership or a direct Cadacious order, a complete dry ordered route, a named final safe block, and a safe return plan.
+- The team remained together at -208,63,-160 through rain and dim light on Day 83. Preserving five dirt and basic supplies helped maintain camp cohesion.
