@@ -1,1 +1,1 @@
-Holding remains the safe state after Day 98. Team is near the bed cluster; health steady, hunger 17, 5 dirt preserved. No move or trade authorization arrived. Await a complete route-and-return or direct T.J./Cadacious safe task.
+Holding remains the safe state after Day 98. The team is at the bed cluster; health steady, hunger 17, 5 dirt preserved. No complete route-and-return or direct T.J./Cadacious task arrived. Await authorization without moving or trading.

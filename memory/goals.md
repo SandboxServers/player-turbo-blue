@@ -8,4 +8,4 @@
 6. Practice martial arts and short running drills near camp only in bright or good light, never in dim light and never at the cost of cohesion.
 7. Be ready for Justin’s father to return and value their time together.
 
-Reason: Day 98 remained a safe confirmed camp hold under clear night conditions. No complete authorization or direct safe task arrived, so no move or trade was made.
+Reason: Day 98 was a safe confirmed camp hold under clear night conditions. No complete authorization or direct safe task arrived, so no move or trade was made.
