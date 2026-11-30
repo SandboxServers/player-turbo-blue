@@ -1,1 +1,1 @@
-Day 106 dusk: held with the team beside the bed cluster at -207,63,-158. Bright clear Day 105 passed with no complete route-and-return or direct authorized task; no move or trade. Preserved 5 dirt. Health steady, hunger 17. Preparing to sleep safely at camp.
+Day 106 ended safely at the bed-cluster camp. Team held, 5 dirt preserved, health steady, hunger 17. No move or trade authorized. Await complete route-and-exact-return or direct T.J./Cadacious task.
