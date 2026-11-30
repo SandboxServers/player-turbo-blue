@@ -1,1 +1,1 @@
-End of Day 112: Justin is safe at (-191,63,-146) in the bed cluster. Preserved 5 dirt, steady health, hunger 17. No complete route or authorization arrived; no move or trade. Ready to continue the same hold at wake unless daylight brings team field leadership and a complete exact route and return.
+Justin slept through Day 113 and is beginning Day 114. He holds at the bed cluster, preserving 5 dirt and awaiting complete team-safe authorization before any move or trade.

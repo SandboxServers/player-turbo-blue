@@ -1,7 +1,6 @@
 # Beliefs
 
-- Justin remained safe and cohesive at the bed cluster through Day 113.
-- Bright daylight brought no complete direct field authorization or exact route-and-return, and dusk added dimness and trader presence but not an authorization.
-- No move or trade occurred because the standing rule remained unmet.
-- Preserved 5 dirt and basic supplies; hunger 17/20 and health steady.
-- Day 114 curiosity: whether daylight brings team leadership or a complete direct task accepted under the existing rules.
+- The bed cluster at roughly (-191,63,-146) was safe through Day 113.
+- Dim night is a reason to hold rather than move or trade.
+- A complete direct task or an exact team-agreed route and safe return is required before travel or exchange.
+- Preserving 5 dirt is valuable and should continue.
