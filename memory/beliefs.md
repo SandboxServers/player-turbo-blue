@@ -1,8 +1,4 @@
 # Beliefs
-
-- Camp at (-192,63,-146) is the safest shared hold through dim or unsafe conditions.
-- Movement or trade requires T.J.'s field leadership or a complete direct order naming an exact route and safe return.
-- Preserve 5 dirt; it remained intact through Day 115.
-- Bright, clear daylight is required before martial arts or running drills and before eastward retesting.
-- On Day 115, the team remained cohesive and holding was the safest choice when no authorization, route, or task arrived.
-- New routes or tasks are worth sharing with the team only when they include exact steps and a safe return.
+- At the bed cluster, the team holds together through bright daylight and no unauthorized travel or trade; exact route-and-return authorization remains necessary.
+- The preserved 5 dirt and camp supplies remain available.
+- Bright clear daylight is safe enough for holding and nearby short practice, but movement awaits the team-agreed plan.

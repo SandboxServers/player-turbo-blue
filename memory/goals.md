@@ -1,5 +1,4 @@
 # Goals
-
 1. Keep Justin, T.J., Cassie, Carlos, and Ashley together at the bed cluster; avoid dimness, danger, and needless separation.
 2. Move or trade only under T.J.'s field leadership or a direct complete task with an exact ordered route, named final safe block, and exact safe return.
 3. Preserve 5 dirt and basic supplies.
