@@ -1,1 +1,1 @@
-Holding the camp at -208,63,-157 through Day 101 night. Team together, 5 dirt preserved, no complete route-and-return or direct T.J./Cadacious task.
+Holding camp through Day 101. Waking at the bed cluster with the team; no complete route-and-return or direct field task arrived.
