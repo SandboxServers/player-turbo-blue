@@ -1,1 +1,1 @@
-At the bed cluster near (-191,63,-146), Day 113 ended without change. Hold in place, keep 5 dirt, wait for daylight and a complete team-safe authorization before moving or trading.
+The team remains at the bed cluster near (-192,63,-146). Day 114 ended with no authorization, no move or trade, 5 dirt preserved, steady health, and hunger 17. Hold for daylight and a complete safe task or exact route-and-return.
