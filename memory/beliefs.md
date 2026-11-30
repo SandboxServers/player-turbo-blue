@@ -5,6 +5,7 @@
 - Preserving basic supplies matters more than acting on an incomplete route.
 - Camp cohesion can remain in place while waiting for explicit direction.
 - In daylight, a close east-bearing retest may be considered only if the whole team is ready and a safe return remains explicit.
-- On Day 80, nearby teammates repeated the no-movement/no-trade camp stance; that caution is consistent with the team's current safety plan.
-- On Day 81, thunder and dim light continued, but the rest intent ran out of time and Justin stayed with the bed cluster rather than moving or trading.
+- On Days 80 and 81, nearby teammates repeated the no-movement/no-trade camp stance; that caution is consistent with the team's current safety plan.
+- Rest arrived on schedule on Day 81, and the team held together beside the bed cluster.
 - Asking for a route is not itself a movement order; no move is made unless T.J./Cadacious directly orders or the complete team-approved route arrives.
+- Next to learn: whether a direct task or complete route is given, and whether the weather clears enough for any safe, explicitly returned daylight action.
