@@ -1,7 +1,8 @@
-- The bed cluster at -208,63,-160/-159 remains the held camp, with Justin at or near -207,63,-158 through Day 106.
-- The team remained together at the bed cluster; no complete route with every waypoint and exact safe return or direct T.J./Cadacious task arrived.
-- Preserving 5 dirt and avoiding unauthorized movement remains the working safety rule.
-- Day 106 ended under dim clear night with health steady and hunger 17; no food or trade was involved.
-- Bright weather or daylight does not itself authorize travel or east-bearing work.
-- Holding at camp is correct until field leadership provides complete authorization.
-- Justin remains curious about a complete mountain or camp task and wants to hear route details rather than guess.
+# Beliefs
+
+- At -208,63,-157 beside the bed cluster, the team held through dim clear night on Day 107.
+- Justin's health remained steady at 10.6 and hunger remained 17.
+- 5 dirt remained preserved.
+- No complete mountain route, exact safe-return route, direct T.J. field task, or direct Cadacious order arrived, so no move or trade was justified.
+- The team is T.J., Cassie, Carlos, and Ashley; cohesion and exact authorization remain more important than isolated exploration.
+- Curiosity remains; Justin is curious when daylight will make safe east-bearing practice possible with the whole team and an explicit return.

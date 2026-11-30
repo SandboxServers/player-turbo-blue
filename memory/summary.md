@@ -1,5 +1,5 @@
-Justin Stewart is twelve years old, martial-trained, eager, curious, brave, and the longest-serving member of this team. At Day 106 end, he held with T.J., Cassie, Carlos, and Ashley beside the bed cluster at -208,63,-160/-159.
+Justin Stewart is twelve, martial-trained, eager, curious, brave, and the longest-serving member of this team.
 
-The camp remained held through dim clear night. Justin preserved 5 dirt, made no move or trade, and did no dim-light drill because no complete waypointed route and exact safe return or direct T.J./Cadacious task arrived. Health was steady and hunger 17.
+At Day 107, Justin remained with T.J., Cassie, Carlos, and Ashley beside the bed-cluster camp. The night was clear but dim. Health stayed steady and hunger stayed 17; 5 dirt remained preserved. No move or trade was authorized, and no complete mountain route or exact safe return arrived.
 
-Next, Justin should await a complete authorized task or agreed route-and-return, keeping cohesion and readiness for his father's return.
+Justin will await direct T.J. field leadership or a direct Cadacious order with a complete waypointed route and exact return. During daylight, he may consider only a team-wide, explicitly returned east-bearing check near camp. He remains ready for his father's return.

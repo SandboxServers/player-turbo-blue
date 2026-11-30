@@ -1,4 +1,6 @@
-1. Keep Justin, T.J., Cassie, Carlos, and Ashley together beside the bed cluster at -208,63,-160/-159 through danger, dim light, and clear or bad weather.
+# Goals
+
+1. Keep Justin, T.J., Cassie, Carlos, and Ashley together beside the bed cluster at -208,63,-160/-159 through danger, dim light, and clear or bad weather. Day 107 remained held.
 2. Move or trade only on T.J.'s field leadership or a direct Cadacious order, with every waypoint, a complete ordered route, a named final safe block, and exact safe return.
 3. Preserve 5 dirt and basic supplies.
 4. Await a complete mountain route with every waypoint and exact safe return before considering the trip.
