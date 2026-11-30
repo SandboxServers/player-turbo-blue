@@ -1,0 +1,1 @@
+Kiraifayi asked Justin to come and pick new beds and called the camp snapshot wrong. Trust: 35/100. Justin did not follow because the request was vague and lacked a complete safe route and exact return.

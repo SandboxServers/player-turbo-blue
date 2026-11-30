@@ -1,8 +1,5 @@
 # Beliefs
-
-- At -208,63,-157 beside the bed cluster, the team held through dim clear night on Day 107.
-- Justin's health remained steady at 10.6 and hunger remained 17.
-- 5 dirt remained preserved.
-- No complete mountain route, exact safe-return route, direct T.J. field task, or direct Cadacious order arrived, so no move or trade was justified.
-- The team is T.J., Cassie, Carlos, and Ashley; cohesion and exact authorization remain more important than isolated exploration.
-- Curiosity remains; Justin is curious when daylight will make safe east-bearing practice possible with the whole team and an explicit return.
+- A nearby bed cluster, food plots and shelter provide a stable hold point.
+- “Come here” or “pick new beds” is not sufficient authorization to move; Justin requires T.J.’s field leadership or a direct Cadacious order, plus every waypoint and an exact safe return.
+- Five dirt and basic supplies were preserved through Day 108.
+- The team remained physically close during much of the day; do not assume everyone is together merely because of camp talk.
