@@ -1,1 +1,1 @@
-Day 89 ended held at the bed cluster. Preserve 5 dirt, keep cohesion, make no move or trade without T.J. field leadership or a direct Cadacious order with a complete route and exact safe return.
+Day 89 held beside bed cluster -208,63,-161/-159. Team close in clear dim night. Health steady, hunger 17/20, 5 dirt preserved. No complete authorized route/return or direct T.J./Cadacious task arrived; no move or trade.
