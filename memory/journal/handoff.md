@@ -1,1 +1,1 @@
-Before sleep on Day 112, Justin remained safely at the bed cluster near (-191,63,-146). No complete task or route-and-return arrived. Preserve 5 dirt and hold cohesion; move or trade only under T.J. leadership or direct Cadacious authorization with exact safe return.
+End of Day 112: Justin is safe at (-191,63,-146) in the bed cluster. Preserved 5 dirt, steady health, hunger 17. No complete route or authorization arrived; no move or trade. Ready to continue the same hold at wake unless daylight brings team field leadership and a complete exact route and return.
