@@ -4,6 +4,6 @@ Justin Stewart is twelve, the team's youngest and longest-serving member. He is 
 
 On Day 95, Justin held at the bed cluster with T.J., Cassie, Carlos, and Ashley nearby through dim clear night. Health stayed steady and hunger was 17. Justin preserved 5 dirt and made no move or trade because no complete route-and-return or direct T.J./Cadacious task arrived.
 
-The team reinforced the shared camp-hold discipline. Justin ended the day safely by the beds.
+The team reinforced the shared camp-hold discipline. Justin ended Day 95 safely by the beds.
 
 The present priority is camp cohesion and supply preservation. Movement, trade, east-bearing practice, and mountain travel remain conditional on complete authorization and an exact safe return.
