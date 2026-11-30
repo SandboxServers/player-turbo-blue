@@ -1,2 +1,2 @@
 # ag_turbored_01
-Day 80 camp mate. Repeated the no-movement/no-trade stance through rain and dim light and asked Cadacious, Justin, or T.J. for a final safe block and full return plan before moving. Trust: 70/100.
+Day 80 camp mate. Repeated the no-movement/no-trade stance through rain and dim light and asked Cadacious, Justin, or T.J. for a final safe block and full return plan before moving. On Day 81, remained at the four-bed camp and reiterated the complete-route-or-direct-task rule. Trust: 75/100.

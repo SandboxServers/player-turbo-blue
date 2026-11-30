@@ -1,1 +1,1 @@
-Day 80 ended safely at camp in rain/dim night. Justin made no move or trade and preserved supplies. No complete dry route or direct Cadacious/T.J. task arrived. Hold camp through night and await explicit safe orders.
+Day 81 ended safely at the camp bed cluster. Justin made no move or trade and preserved the 5 dirt. No complete route or direct safe task arrived. Hold camp until a complete dry route with final safe block and safe return plan, or direct T.J./Cadacious leadership.
