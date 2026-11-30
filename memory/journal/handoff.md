@@ -1,1 +1,1 @@
-The team remains at the bed cluster near (-192,63,-146). Day 114 ended with no authorization, no move or trade, 5 dirt preserved, steady health, and hunger 17. Hold for daylight and a complete safe task or exact route-and-return.
+End of Day 114: stayed with the team at the bed cluster near (-192,63,-146); it became rainy and dim at night. No move or trade occurred because no exact route-and-return or complete direct task arrived. Preserve 5 dirt and keep the team cohesive. Tomorrow, wait for bright daylight and authorization before doing more than camp-safe holding.
