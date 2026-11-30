@@ -1,4 +1,4 @@
-Justin Stewart held Day 90 beside the bed cluster near -208,63,-160/-159 with T.J., Cassie, Carlos, and Ashley. Bright daylight turned to clear dim night. Health stayed steady and hunger remained 17/20. Justin preserved 5 dirt.
+Justin Stewart held Day 90 beside the bed cluster near -208,63,-160/-159 with T.J., Cassie, Carlos, and Ashley. The night stayed clear and dim. Health stayed steady and hunger remained 17/20. Justin preserved 5 dirt.
 
 No complete authorized route, waypoint list, named final safe block, exact safe return, or direct T.J./Cadacious task arrived. Justin repeated the camp hold and made no move or trade.
 
