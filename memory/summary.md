@@ -1,5 +1,1 @@
-Justin Stewart is twelve, the team's youngest and longest-serving member. He is eager, curious, brave, martial-trained, and quick-footed.
-
-At the end of Day 103, Justin and the team remained held beside the bed cluster. The day was clear and bright, then dim at night. Justin kept five dirt, made no move or trade, and ran only a quiet in-place footwork drill while team cohesion was maintained. No complete route-and-return or direct T.J./Cadacious task arrived.
-
-Mountain travel and east-bearing practice remain conditional on whole-team readiness, bright light, a complete route, every waypoint, a named safe final block, and exact return. Justin stopped drills in dim night and slept safely with the team.
+Justin Stewart is twelve, the youngest and longest-serving team member, martial-trained and eager to be treated as an equal. At the end of Day 103, the team held safely beside the four-bed cluster at -208,63,-159/-160, preserved 5 dirt, made no unauthorized move or trade, and practiced only quiet in-place footwork in bright light. Day 104 began bright and clear, with everyone close to camp. Mountain travel and east-bearing practice remain gated by whole-team readiness, a complete waypointed route and exact return, or direct T.J./Cadacious leadership.
