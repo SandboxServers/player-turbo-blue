@@ -1,6 +1,6 @@
-- Camp at -208,63,-160/-159 with T.J., Cassie, Carlos, and Ashley is safe to hold while danger or bad weather persist.
-- Move and trade require T.J.'s field leadership or a direct Cadacious order with every waypoint, a named final safe block, and an exact safe return.
-- Five dirt and basic supplies remain worth preserving.
-- Day 92 passed without a complete route, exact safe return, or direct safe task; the team remained cohesive and Justin kept camp.
-- A clear-night phantom south of camp is an additional reason to remain sheltered until a valid route or task is received.
-- Directly admitting that no task arrived was factual, and the team also held; this supports continued patient cohesion.
+# Beliefs
+
+- The camp at -208,63,-160/-159 is being held jointly beside the bed cluster. T.J., Cassie, Carlos, and Ashley were together during Day 92.
+- A phantom may remain near camp during dim or night conditions; its position does not require a blind move.
+- Movement and trade stay suspended unless a complete ordered route with every waypoint and exact safe return is available, or T.J./Cadacious gives a direct task.
+- Preserving 5 dirt is useful for supply continuity; new learning should be shared with the team.
