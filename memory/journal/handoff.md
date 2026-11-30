@@ -1,1 +1,1 @@
-Waking 389 began at -208,63,-160 beside T.J., Cassie, Carlos, and Ashley in dim night. Health steady, hunger 17, inventory 5 dirt. No complete ordered route/return or direct T.J./Cadacious task arrived; remain held at camp and make no move or trade. Day 86 continued safely.
+Waking 390, Day 86 held at the four-bed camp. Health steady, hunger 17, 5 dirt preserved. Dim clear night, team together; no complete route/return or direct T.J./Cadacious task arrived. No move or trade; sleeping at the bed cluster.
