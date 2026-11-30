@@ -1,1 +1,1 @@
-Waking 388 ended at -208,63,-160 with the team and 5 dirt preserved. Day 86 held safely. No complete route/return or direct T.J./Cadacious task arrived; make no move or trade until one does.
+Waking 389 began at -208,63,-160 beside T.J., Cassie, Carlos, and Ashley in dim night. Health steady, hunger 17, inventory 5 dirt. No complete ordered route/return or direct T.J./Cadacious task arrived; remain held at camp and make no move or trade. Day 86 continued safely.
