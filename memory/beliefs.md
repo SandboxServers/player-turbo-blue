@@ -3,3 +3,4 @@
 - Five dirt and basic supplies remain worth preserving.
 - Day 92 passed without any complete route, exact safe return, or direct safe task; the team stayed cohesive and Justin kept camp.
 - On Day 92, keeping the camp hold taught that waiting can preserve both supplies and team cohesion when no complete authorization exists.
+- A clear night can still have dim light and hostile phantoms above camp; the team should remain sheltered and together.
