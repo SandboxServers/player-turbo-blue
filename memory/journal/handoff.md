@@ -1,1 +1,1 @@
-Waking 390, Day 86 held at the four-bed camp. Health steady, hunger 17, 5 dirt preserved. Dim clear night, team together; no complete route/return or direct T.J./Cadacious task arrived. No move or trade; sleeping at the bed cluster.
+Waking 392, Day 87 held at the bed cluster. Bright daylight then dim clear night. Health steady, hunger 17, 5 dirt preserved. Team remained together at/near the bed cluster. No complete route and safe return or direct T.J./Cadacious task arrived; no move or trade occurred.
