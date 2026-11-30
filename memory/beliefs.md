@@ -1,9 +1,8 @@
 # Beliefs
 
-- The camp at -208,63,-160/-159 is held jointly beside the bed cluster. The team remained together around the beds through Day 95.
-- Day 95 was clear; light changed from bright to dim after dusk. Justin did not practice in dim light.
-- Movement and trade stay suspended unless T.J. provides field leadership or Cadacious gives a direct order with a complete dry route, every waypoint, a named final safe block, and an exact safe return.
-- Preserving 5 dirt is useful for supply continuity; new learning should be shared with the team.
-- Resting at the beds is the safe default when no valid task or route arrives.
-- On waking 429, Justin found the team and bed cluster intact in dim clear night, with steady health and hunger 17. Holding camp needs no action unless danger or a valid task arrives.
-- Justin is curious about the east bearing and the mountain route, but neither should be tested or taken without the required team and exact return.
+- On Day 95, holding the bed cluster was safe and successful: the team remained nearby, health was steady, hunger was 17, weather was clear, and 5 dirt was preserved.
+- Movement and trade require T.J.'s field leadership or a direct Cadacious order, plus a complete route, every waypoint, a final safe block, and an exact return. An incomplete condition is not enough.
+- Dim light is unsuitable for east-bearing practice and martial arts drills.
+- Camp cohesion is more important than uncertain travel.
+- The team used and repeated the hold message at the bed cluster, making shared discipline clear.
+- New curiosity: how the team will organize the next clear-day task and whether a complete route-and-return will arrive.

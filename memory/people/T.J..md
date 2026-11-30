@@ -1,3 +1,3 @@
 # T.J.
 
-T.J. remained a key field leader for the team at camp through Day 88. Justin held without a complete route or direct T.J./Cadacious task and did not move or trade. Trust: 92/100.
+Team member and intended field leader. Trust: 100/100. Justin regards T.J.'s field leadership and direct Cadacious orders as the required authorization for movement or trade. No new direct task arrived on Day 95.

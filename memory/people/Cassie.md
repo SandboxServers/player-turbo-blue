@@ -1,1 +1,3 @@
-Cassie remained at or beside the camp cluster on Day 92 and spoke in favor of holding without an accepted route or direct task. Trust 90/100; Justin relies on the team's cohesion and values her safety-minded presence.
+# Cassie
+
+Team member held with Justin at the bed cluster on Day 95. Trust: 100/100. Her presence supports camp cohesion and shared safety; no new disagreement or concern was observed.

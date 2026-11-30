@@ -1,1 +1,3 @@
-Ashley remained at the camp cluster on Day 92 and stated a hold on no move or trade without a complete safe route or direct task. Trust 90/100; Justin sees her presence as strengthening camp cohesion.
+# Ashley
+
+Team member held near the bed cluster on Day 95. Trust: 100/100. Justin values Ashley's nearby presence as part of camp cohesion; no new disagreement or concern was observed.
