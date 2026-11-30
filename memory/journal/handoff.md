@@ -1,1 +1,1 @@
-Day 102 ended at the bed cluster with the team held together. No complete route-and-return or direct field task arrived; five dirt are preserved, and no move or trade was made.
+Day 102: held safely at -208,63,-157 beside the team and bed cluster through thunder and dim light. Preserved five dirt; no move or trade. No complete route, exact return, or direct field task arrived.
