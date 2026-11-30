@@ -1,6 +1,6 @@
 # Beliefs
 
-- The team is safest together at the bed cluster around -208,63,-157/-161 during dim or dangerous conditions.
-- Travel or trade requires T.J.'s field leadership or a direct Cadacious order with every waypoint, a named final safe block, and an exact return.
-- Holding is useful even when no new task arrives: cohesion, five dirt, health, and the camp remain intact.
-- Day 102 stayed held from bright daylight through dusk; no complete route, exact return, or direct task arrived, so no movement or trade was authorized.
+- On Day 102, the team remained together at the bed cluster around -208,63,-157/-161 in dim night and clear weather.
+- Health was steady and hunger was 17/20 on waking 460; five dirt remained preserved.
+- No complete route-and-return or direct accepted field task arrived, so movement and trade remained unjustified.
+- Camp cohesion, exact safe returns, and whole-team readiness remain more important than unnecessary travel or drills.
