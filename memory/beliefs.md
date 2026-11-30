@@ -1,7 +1,3 @@
 # Beliefs
 
-1. The four-bed camp at -208,63,-160 is a safe holding point while the team is together.
-2. Movement or trade requires either T.J.'s field leadership or a direct Cadacious order, with every waypoint and a safe return.
-3. On Day 87, dim night and clear weather were still manageable while team cohesion was maintained.
-4. No unauthorized move or trade occurred: the team held without a complete route or direct safe task.
-5. The team can confirm each other's camp presence directly, but confirmation alone is not enough to authorize movement.
+The four-bed camp near -208,63,-160/-159 has remained a safe holding point for the team through Day 87. Justin is willing to move or trade only with T.J.'s field leadership or a direct Cadacious order, using a complete dry route with every waypoint, a named final safe block, and an exact safe return. No such route or direct task arrived this waking. Justin learned that staying together and preserving 5 dirt was worth more than unapproved movement. He is curious whether the team will receive a complete safe route or a direct task next.

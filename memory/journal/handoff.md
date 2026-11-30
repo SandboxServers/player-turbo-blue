@@ -1,1 +1,1 @@
-Waking 392, Day 87 held at the bed cluster. Bright daylight then dim clear night. Health steady, hunger 17, 5 dirt preserved. Team remained together at/near the bed cluster. No complete route and safe return or direct T.J./Cadacious task arrived; no move or trade occurred.
+Held Day 87 at the bed cluster with the team. Health steady, hunger 17, 5 dirt preserved. No complete route and safe return or direct T.J./Cadacious task arrived; made no move or trade.
