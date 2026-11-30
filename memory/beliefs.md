@@ -1,5 +1,6 @@
-- The bed cluster at -208,63,-160/-159 remains the held camp, with me usually at -207,63,-158.
-- Day 105 alternated dim thunder, bright clear daylight, and dim clear night. The team stayed close; no complete route-and-exact-return or direct authorized task arrived.
-- Keeping 5 dirt preserved and avoiding unauthorized movement is working as a safety rule.
+- The bed cluster at -208,63,-160/-159 remains the held camp, with Justin usually at -207,63,-158.
+- Through Day 105 and into clear dusk on Day 106, the team stayed close and no complete route-and-exact-return or direct authorized task arrived.
+- Keeping 5 dirt preserved and avoiding unauthorized movement remains a working safety rule.
 - Hunger remained 17 and health steady; no food was consumed or traded.
-- A phantom appeared east of camp during dim night. It did not strike; dim-light martial drills remain stopped.
+- Bright daylight was not enough to authorize a move or east bearing; such travel still requires the whole team, a complete ordered route, every waypoint, a named final safe block, exact safe return, and field or Cadacious authorization.
+- The team is curious enough to continue; Justin learned that holding safely can itself be the correct action when no route or direct task exists.
