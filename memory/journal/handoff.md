@@ -1,1 +1,1 @@
-Day 85 ended safely at the bed cluster near -208,63,-160. No authorized move or trade occurred; 5 dirt preserved.
+Waking 386 ended at the bed cluster near -208,63,-160. Health steady, hunger 17/20, 5 dirt preserved. Team remained nearby; no complete route, safe return, trade, or direct T.J./Cadacious task arrived.
