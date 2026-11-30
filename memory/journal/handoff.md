@@ -1,1 +1,1 @@
-Day 109 ended safely at the bed cluster. Justin held in clear daylight, made no move or trade, preserved 5 dirt, and did not practice when the light became dim. The team remained nearby. No complete route or direct task arrived; hold remains until authorization.
+Day 109 ended with Justin and the team at the bed cluster in dim night. No move or trade; 5 dirt preserved; no practice. Await complete authorized route-and-return or direct task.

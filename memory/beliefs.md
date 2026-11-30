@@ -1,7 +1,4 @@
 # Beliefs
-
-- A complete route or direct Cadacious/T.J. authorization is required before Justin moves or trades.
-- The bed-cluster camp at roughly (-191,63,-146) is the held safe position for Justin and the team.
-- Dim or dangerous conditions are not a time for martial practice or running drills.
-- Justin preserves 5 dirt and basic supplies until a justified task requires use.
-- No complete mountain route or exact east route-and-return had arrived through waking 485.
+- At the bed cluster, dim light makes unauthorized movement and training unsafe or needlessly risky.
+- Holding with the team is appropriate while no complete ordered route, exact return, or direct authorization has arrived.
+- Preserving 5 dirt is feasible and remains important.
