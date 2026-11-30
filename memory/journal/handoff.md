@@ -1,1 +1,1 @@
-Day 108 held at the bed cluster; no errand or move remained in progress. Health steady, hunger 17, 5 dirt preserved. Wake for daylight and an actual complete route-and-return or T.J./Cadacious authorization.
+Day 109 ended safely at the bed cluster; no authorized move or trade, 5 dirt preserved, no practice in dim rain.
