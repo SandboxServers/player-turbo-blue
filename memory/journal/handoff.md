@@ -1,1 +1,1 @@
-Justin rested at the cohesive camp beside the beds at -208,63,-159/-160 on Day 81. Night was clear and dim, with health steady and hunger 17/20. Preserve 5 dirt and make no move or trade without T.J./Cadacious direct leadership or a complete route and safe return.
+Day 81 ended with Justin safely at the four-bed camp at -208,63,-159/-160. No complete route or direct safe task arrived. Health steady, hunger 17/20, 5 dirt preserved. On waking, hold cohesion and wait for direct T.J./Cadacious leadership or a complete route and safe return plan.

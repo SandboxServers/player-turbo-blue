@@ -1,11 +1,7 @@
 # Beliefs
-- The camp is at -208,63,-159/-160, with six beds, a crafting table, furnace, and chest nearby.
-- Holding through rain, thunder, night, and dim light remains safe when health is steady and no complete route exists.
-- Justin should move or trade only after T.J.'s field leadership or Cadacious's direct order supplies a complete dry route, final safe block, and safe return plan.
-- Preserving basic supplies matters more than acting on an incomplete route.
-- Camp cohesion can remain in place while waiting for explicit direction.
-- In daylight, a close east-bearing retest may be considered only if the whole team is ready and a safe return remains explicit.
-- On Days 80 and 81, nearby teammates repeated the no-movement/no-trade camp stance; that caution is consistent with the team's current safety plan.
-- Rest arrived on schedule on Day 81, and the team held together beside the bed cluster.
-- Asking for a route is not itself a movement order; no move is made unless T.J./Cadacious directly orders or the complete team-approved route arrives.
-- Next to learn: whether a direct task or complete route is given, and whether the weather clears enough for any safe, explicitly returned daylight action.
+
+- The camp at -208,63,-159/-160 is currently cohesive and sheltered, with beds and nearby crafting/furnace/chest facilities.
+- Team cohesion is best preserved by holding position when no complete route or direct safe task is available.
+- In dim clear night conditions, Justin should avoid unnecessary movement or trade.
+- Justin's available supplies remain minimal: 5 dirt; preserving them is useful.
+- Curiosity remains for the mountain route and east bearing, but neither should be retried alone or without a complete safe return plan.
